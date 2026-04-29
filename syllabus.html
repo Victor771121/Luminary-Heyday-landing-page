@@ -1,0 +1,557 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Subjects & Syllabus — Luminary Scholar Academy</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="syllabus.css" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+
+<body>
+
+    <!-- ===== NAVBAR ===== -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">
+                <span class="logo-icon">&#9670;</span>
+                <span class="logo-text">Luminary Heyday School</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html#about">About</a></li>
+                <li><a href="index.html#faculty">Faculty</a></li>
+                <li><a href="index.html#academics">Academics</a></li>
+                <li><a href="syllabus.html" class="active-page">Syllabus</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="index.html#enroll">Admissions</a></li>
+            </ul>
+            <a href="index.html#enroll" class="btn btn-primary nav-cta">Apply Now</a>
+            <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- ===== PAGE HERO ===== -->
+    <header class="syl-hero">
+        <div class="syl-hero-overlay"></div>
+        <div class="syl-hero-content">
+            <p class="section-eyebrow light">Nigerian Curriculum</p>
+            <h1 class="syl-hero-title">Subjects &amp; Syllabus</h1>
+            <p class="syl-hero-sub">
+                Aligned with the Nigerian Educational Research and Development Council (NERDC)
+                curriculum for Junior &amp; Senior Secondary School.
+            </p>
+        </div>
+    </header>
+
+    <!-- ===== TAB NAVIGATION ===== -->
+    <div class="syl-tabs-wrap">
+        <div class="syl-tabs container">
+            <button class="syl-tab active" data-target="jss">Junior Secondary (JSS 1–3)</button>
+            <button class="syl-tab" data-target="sss">Senior Secondary (SSS 1–3)</button>
+        </div>
+    </div>
+
+    <!-- ===== MAIN CONTENT ===== -->
+    <main class="container syl-main">
+
+        <!-- ========== JSS PANEL ========== -->
+        <div class="syl-panel active" id="jss">
+
+            <p class="syl-intro">
+                The Junior Secondary School curriculum covers compulsory core subjects for all students,
+                building a broad foundation across languages, sciences, humanities and vocational studies.
+            </p>
+
+            <!-- COMPULSORY CORE -->
+            <h2 class="syl-group-title">Core Compulsory Subjects</h2>
+            <div class="syl-grid">
+
+                <div class="syl-card syl-card--featured">
+                    <div class="syl-card-head">
+                        <span class="syl-icon"><i class="fa-solid fa-book-open"></i></span>
+                        <div>
+                            <h3>English Language</h3>
+                            <span class="curriculum-badge">Nigerian &amp; British Curriculum</span>
+                        </div>
+                    </div>
+                    <p class="syl-card-note">
+                        Our English programme blends the <strong>NERDC/WAEC</strong> Nigerian framework
+                        with the <strong>Cambridge / British</strong> curriculum, giving students
+                        dual proficiency recognised locally and internationally.
+                    </p>
+                    <div class="syl-dual-cols">
+                        <div>
+                            <p class="syl-sub-label">🇳🇬 Nigerian (WAEC/NECO)</p>
+                            <ul>
+                                <li>Oral English &amp; Phonetics</li>
+                                <li>Reading Comprehension</li>
+                                <li>Summary Writing</li>
+                                <li>Essay &amp; Letter Writing</li>
+                                <li>Grammar &amp; Vocabulary</li>
+                                <li>Continuous Writing</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <p class="syl-sub-label">🇬🇧 British (Cambridge)</p>
+                            <ul>
+                                <li>Directed Writing &amp; Composition</li>
+                                <li>Reading Passages &amp; Inference</li>
+                                <li>Narrative &amp; Descriptive Writing</li>
+                                <li>Argumentative &amp; Discursive Writing</li>
+                                <li>Language Analysis &amp; Register</li>
+                                <li>Speaking &amp; Listening Assessment</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="syl-card">
+                    <div class="syl-card-head">
+                        <span class="syl-icon"><i class="fa-solid fa-calculator"></i></span>
+                        <h3>Mathematics</h3>
+                    </div>
+                    <ul>
+                        <li>Number &amp; Numeration</li>
+                        <li>Basic Operations &amp; Fractions</li>
+                        <li>Algebraic Expressions</li>
+                        <li>Geometry &amp; Mensuration</li>
+                        <li>Statistics &amp; Probability</li>
+                        <li>Sets &amp; Logical Reasoning</li>
+                    </ul>
+                </div>
+
+                <div class="syl-card">
+                    <div class="syl-card-head">
+                        <span class="syl-icon"><i class="fa-solid fa-flask"></i></span>
+                        <h3>Basic Science &amp; Technology</h3>
+                    </div>
+                    <ul>
+                        <li>Living &amp; Non-living Things</li>
+                        <li>Matter &amp; Energy</li>
+                        <li>Simple Machines</li>
+                        <li>Basic Electronics</li>
+                        <li>Environmental Science</li>
+                        <li>Health &amp; Safety</li>
+                    </ul>
+                </div>
+
+                <div class="syl-card">
+                    <div class="syl-card-head">
+                        <span class="syl-icon"><i class="fa-solid fa-globe-africa"></i></span>
+                        <h3>Social Studies</h3>
+                    </div>
+                    <ul>
+                        <li>The Family &amp; Community</li>
+                        <li>Nigerian History &amp; Culture</li>
+                        <li>Government &amp; Citizenship</li>
+                        <li>Economic Activities</li>
+                        <li>Environmental Education</li>
+                        <li>Human Rights</li>
+                    </ul>
+                </div>
+
+                <div class="syl-card">
+                    <div class="syl-card-head">
+                        <span class="syl-icon"><i class="fa-solid fa-cross"></i></span>
+                        <h3>Religious &amp; National Values</h3>
+                    </div>
+                    <ul>
+                        <li>Christian Religious Studies (CRS)</li>
+                        <li>Islamic Studies (IRS)</li>
+                        <li>Civic Education</li>
+                        <li>Security Education</li>
+                        <li>National Values &amp; Ethics</li>
+                    </ul>
+                </div>
+
+                <div class="syl-card">
+                    <div class="syl-card-head">
+                        <span class="syl-icon"><i class="fa-solid fa-language"></i></span>
+                        <h3>French / Hausa / Igbo / Yoruba</h3>
+                    </div>
+                    <ul>
+                        <li>Oral &amp; Written Expression</li>
+                        <li>Reading &amp; Comprehension</li>
+                        <li>Grammar &amp; Vocabulary</li>
+                        <li>Cultural Studies</li>
+                        <li>Literature Texts</li>
+                    </ul>
+                </div>
+
+                <div class="syl-card">
+                    <div class="syl-card-head">
+                        <span class="syl-icon"><i class="fa-solid fa-computer"></i></span>
+                        <h3>Computer Studies / ICT</h3>
+                    </div>
+                    <ul>
+                        <li>Introduction to Computers</li>
+                        <li>Operating Systems</li>
+                        <li>Word Processing &amp; Spreadsheets</li>
+                        <li>Internet &amp; Email Basics</li>
+                        <li>Programming Fundamentals</li>
+                    </ul>
+                </div>
+
+                <div class="syl-card">
+                    <div class="syl-card-head">
+                        <span class="syl-icon"><i class="fa-solid fa-music"></i></span>
+                        <h3>Cultural &amp; Creative Arts</h3>
+                    </div>
+                    <ul>
+                        <li>Visual Arts &amp; Drawing</li>
+                        <li>Music Theory &amp; Practice</li>
+                        <li>Drama &amp; Performing Arts</li>
+                        <li>Crafts &amp; Design</li>
+                        <li>Nigerian Cultural Heritage</li>
+                    </ul>
+                </div>
+
+                <div class="syl-card">
+                    <div class="syl-card-head">
+                        <span class="syl-icon"><i class="fa-solid fa-utensils"></i></span>
+                        <h3>Home Economics / Agricultural Science</h3>
+                    </div>
+                    <ul>
+                        <li>Food &amp; Nutrition</li>
+                        <li>Clothing &amp; Textiles</li>
+                        <li>Home Management</li>
+                        <li>Crop Production Basics</li>
+                        <li>Animal Husbandry Basics</li>
+                    </ul>
+                </div>
+
+            </div><!-- /syl-grid -->
+        </div><!-- /jss panel -->
+
+
+        <!-- ========== SSS PANEL ========== -->
+        <div class="syl-panel" id="sss">
+
+            <p class="syl-intro">
+                Senior Secondary students choose a science, arts, commercial or technical track.
+                All students take compulsory core subjects plus electives from their chosen track.
+            </p>
+
+            <!-- COMPULSORY -->
+            <h2 class="syl-group-title">Compulsory Core (All Tracks)</h2>
+            <div class="syl-grid">
+
+                <div class="syl-card syl-card--featured">
+                    <div class="syl-card-head">
+                        <span class="syl-icon"><i class="fa-solid fa-book-open"></i></span>
+                        <div>
+                            <h3>English Language</h3>
+                            <span class="curriculum-badge">Nigerian &amp; British Curriculum</span>
+                        </div>
+                    </div>
+                    <p class="syl-card-note">
+                        At SSS level, students are prepared for both <strong>WAEC/NECO</strong>
+                        and <strong>Cambridge IGCSE / O-Level</strong> English examinations,
+                        ensuring global university readiness.
+                    </p>
+                    <div class="syl-dual-cols">
+                        <div>
+                            <p class="syl-sub-label">🇳🇬 Nigerian (WAEC/NECO)</p>
+                            <ul>
+                                <li>Oral English &amp; Phonology</li>
+                                <li>Comprehension &amp; Summary</li>
+                                <li>Essay, Report &amp; Formal Writing</li>
+                                <li>Lexis, Structure &amp; Grammar</li>
+                                <li>Literature in English</li>
+                                <li>Continuous Writing</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <p class="syl-sub-label">🇬🇧 British (Cambridge O-Level)</p>
+                            <ul>
+                                <li>Directed Writing &amp; Composition</li>
+                                <li>Reading &amp; Writer's Effect</li>
+                                <li>Informative &amp; Persuasive Writing</li>
+                                <li>Narrative &amp; Descriptive Writing</li>
+                                <li>Language Analysis &amp; Register</li>
+                                <li>Speaking &amp; Listening (Coursework)</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="syl-card">
+                    <div class="syl-card-head">
+                        <span class="syl-icon"><i class="fa-solid fa-calculator"></i></span>
+                        <h3>Mathematics</h3>
+                    </div>
+                    <ul>
+                        <li>Algebra &amp; Indices</li>
+                        <li>Trigonometry</li>
+                        <li>Coordinate Geometry</li>
+                        <li>Calculus (Further Maths)</li>
+                        <li>Statistics &amp; Probability</li>
+                        <li>Vectors &amp; Matrices</li>
+                    </ul>
+                </div>
+
+                <div class="syl-card">
+                    <div class="syl-card-head">
+                        <span class="syl-icon"><i class="fa-solid fa-shield-halved"></i></span>
+                        <h3>Civic Education</h3>
+                    </div>
+                    <ul>
+                        <li>Democracy &amp; Governance</li>
+                        <li>Human Rights &amp; Responsibilities</li>
+                        <li>Rule of Law</li>
+                        <li>National Security</li>
+                        <li>Citizenship &amp; Leadership</li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <!-- SCIENCE TRACK -->
+            <h2 class="syl-group-title track-science">
+                <span class="track-badge science">Science Track</span>
+            </h2>
+            <div class="syl-grid">
+
+                <div class="syl-card">
+                    <div class="syl-card-head">
+                        <span class="syl-icon science"><i class="fa-solid fa-atom"></i></span>
+                        <h3>Physics</h3>
+                    </div>
+                    <ul>
+                        <li>Mechanics &amp; Motion</li>
+                        <li>Waves &amp; Sound</li>
+                        <li>Light &amp; Optics</li>
+                        <li>Electricity &amp; Magnetism</li>
+                        <li>Modern Physics &amp; Electronics</li>
+                        <li>Energy &amp; Power</li>
+                    </ul>
+                </div>
+
+                <div class="syl-card">
+                    <div class="syl-card-head">
+                        <span class="syl-icon science"><i class="fa-solid fa-flask"></i></span>
+                        <h3>Chemistry</h3>
+                    </div>
+                    <ul>
+                        <li>Atomic Structure &amp; Bonding</li>
+                        <li>Periodic Table</li>
+                        <li>Acids, Bases &amp; Salts</li>
+                        <li>Organic Chemistry</li>
+                        <li>Electrochemistry</li>
+                        <li>Industrial Chemistry</li>
+                    </ul>
+                </div>
+
+                <div class="syl-card">
+                    <div class="syl-card-head">
+                        <span class="syl-icon science"><i class="fa-solid fa-dna"></i></span>
+                        <h3>Biology</h3>
+                    </div>
+                    <ul>
+                        <li>Cell Biology &amp; Genetics</li>
+                        <li>Plant &amp; Animal Physiology</li>
+                        <li>Ecology &amp; Environment</li>
+                        <li>Evolution &amp; Classification</li>
+                        <li>Reproduction &amp; Growth</li>
+                        <li>Nutrition &amp; Health</li>
+                    </ul>
+                </div>
+
+                <div class="syl-card">
+                    <div class="syl-card-head">
+                        <span class="syl-icon science"><i class="fa-solid fa-square-root-variable"></i></span>
+                        <h3>Further Mathematics</h3>
+                    </div>
+                    <ul>
+                        <li>Polynomials &amp; Equations</li>
+                        <li>Differentiation &amp; Integration</li>
+                        <li>Complex Numbers</li>
+                        <li>Mechanics</li>
+                        <li>Probability Distributions</li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <!-- ARTS TRACK -->
+            <h2 class="syl-group-title track-arts">
+                <span class="track-badge arts">Arts Track</span>
+            </h2>
+            <div class="syl-grid">
+
+                <div class="syl-card">
+                    <div class="syl-card-head">
+                        <span class="syl-icon arts"><i class="fa-solid fa-landmark"></i></span>
+                        <h3>Government</h3>
+                    </div>
+                    <ul>
+                        <li>Political Concepts &amp; Ideologies</li>
+                        <li>Nigerian Constitutional History</li>
+                        <li>Arms of Government</li>
+                        <li>International Relations</li>
+                        <li>Electoral Systems</li>
+                    </ul>
+                </div>
+
+                <div class="syl-card">
+                    <div class="syl-card-head">
+                        <span class="syl-icon arts"><i class="fa-solid fa-scroll"></i></span>
+                        <h3>Literature in English</h3>
+                    </div>
+                    <ul>
+                        <li>Prose — African &amp; Non-African</li>
+                        <li>Drama — Prescribed Texts</li>
+                        <li>Poetry — Analysis &amp; Appreciation</li>
+                        <li>Literary Devices &amp; Criticism</li>
+                    </ul>
+                </div>
+
+                <div class="syl-card">
+                    <div class="syl-card-head">
+                        <span class="syl-icon arts"><i class="fa-solid fa-clock-rotate-left"></i></span>
+                        <h3>History</h3>
+                    </div>
+                    <ul>
+                        <li>Pre-colonial Nigeria</li>
+                        <li>Colonial Rule &amp; Resistance</li>
+                        <li>Nigerian Independence</li>
+                        <li>African History</li>
+                        <li>World History</li>
+                    </ul>
+                </div>
+
+                <div class="syl-card">
+                    <div class="syl-card-head">
+                        <span class="syl-icon arts"><i class="fa-solid fa-language"></i></span>
+                        <h3>Yoruba / Igbo / Hausa</h3>
+                    </div>
+                    <ul>
+                        <li>Oral Tradition &amp; Folklore</li>
+                        <li>Grammar &amp; Composition</li>
+                        <li>Prescribed Literary Texts</li>
+                        <li>Cultural &amp; Historical Studies</li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <!-- COMMERCIAL TRACK -->
+            <h2 class="syl-group-title track-commercial">
+                <span class="track-badge commercial">Commercial Track</span>
+            </h2>
+            <div class="syl-grid">
+
+                <div class="syl-card">
+                    <div class="syl-card-head">
+                        <span class="syl-icon commercial"><i class="fa-solid fa-coins"></i></span>
+                        <h3>Financial Accounting</h3>
+                    </div>
+                    <ul>
+                        <li>Double Entry Bookkeeping</li>
+                        <li>Trial Balance &amp; Final Accounts</li>
+                        <li>Partnership &amp; Company Accounts</li>
+                        <li>Bank Reconciliation</li>
+                        <li>Depreciation &amp; Provisions</li>
+                    </ul>
+                </div>
+
+                <div class="syl-card">
+                    <div class="syl-card-head">
+                        <span class="syl-icon commercial"><i class="fa-solid fa-chart-line"></i></span>
+                        <h3>Economics</h3>
+                    </div>
+                    <ul>
+                        <li>Demand, Supply &amp; Elasticity</li>
+                        <li>Market Structures</li>
+                        <li>National Income &amp; GDP</li>
+                        <li>Money, Banking &amp; Finance</li>
+                        <li>International Trade</li>
+                        <li>Nigerian Economy</li>
+                    </ul>
+                </div>
+
+                <div class="syl-card">
+                    <div class="syl-card-head">
+                        <span class="syl-icon commercial"><i class="fa-solid fa-briefcase"></i></span>
+                        <h3>Commerce</h3>
+                    </div>
+                    <ul>
+                        <li>Trade &amp; Aids to Trade</li>
+                        <li>Retail &amp; Wholesale Trade</li>
+                        <li>Banking &amp; Insurance</li>
+                        <li>Transportation &amp; Warehousing</li>
+                        <li>Business Documents</li>
+                    </ul>
+                </div>
+
+                <div class="syl-card">
+                    <div class="syl-card-head">
+                        <span class="syl-icon commercial"><i class="fa-solid fa-keyboard"></i></span>
+                        <h3>Office Practice / Data Processing</h3>
+                    </div>
+                    <ul>
+                        <li>Office Organisation &amp; Management</li>
+                        <li>Filing &amp; Records Management</li>
+                        <li>Typewriting / Keyboarding</li>
+                        <li>Spreadsheets &amp; Databases</li>
+                        <li>Business Communication</li>
+                    </ul>
+                </div>
+
+            </div>
+
+        </div><!-- /sss panel -->
+
+    </main>
+
+    <!-- ===== WAEC / NECO NOTE ===== -->
+    <section class="syl-note">
+        <div class="container syl-note-inner">
+            <i class="fa-solid fa-circle-info"></i>
+            <p>
+                All syllabuses are aligned with <strong>WAEC</strong> (West African Examinations Council)
+                and <strong>NECO</strong> (National Examinations Council) examination requirements,
+                as prescribed by the <strong>NERDC</strong> Nigerian national curriculum framework.
+            </p>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER STRIP ===== -->
+    <footer class="syl-footer">
+        <div class="container">
+            <span class="nav-logo">
+                <span class="logo-icon">&#9670;</span>
+                <span class="logo-text">The Luminary Scholar Academy</span>
+            </span>
+            <a href="index.html" class="btn btn-gold"
+                style="font-family:'Cinzel',serif;font-size:0.7rem;letter-spacing:0.1em;">
+                Back to Home
+            </a>
+        </div>
+    </footer>
+
+    <script>
+        // Tab switching
+        const tabs = document.querySelectorAll('.syl-tab');
+        const panels = document.querySelectorAll('.syl-panel');
+
+        tabs.forEach(tab => {
+            tab.addEventListener('click', () => {
+                tabs.forEach(t => t.classList.remove('active'));
+                panels.forEach(p => p.classList.remove('active'));
+                tab.classList.add('active');
+                document.getElementById(tab.dataset.target).classList.add('active');
+            });
+        });
+    </script>
+    <script src="nav.js"></script>
+</body>
+
+</html>

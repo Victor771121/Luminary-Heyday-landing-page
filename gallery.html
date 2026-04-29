@@ -1,0 +1,1296 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gallery � Luminary Scholar Academy</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="gallery.css" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+
+<body>
+
+    <!-- ===== NAVBAR ===== -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">
+                <span class="logo-icon">&#9670;</span>
+                <span class="logo-text">Luminary Heyday School</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html#about">About</a></li>
+                <li><a href="index.html#faculty">Faculty</a></li>
+                <li><a href="index.html#academics">Academics</a></li>
+                <li><a href="syllabus.html">Syllabus</a></li>
+                <li><a href="gallery.html" class="active-page">Gallery</a></li>
+                <li><a href="index.html#enroll">Admissions</a></li>
+            </ul>
+            <a href="index.html#enroll" class="btn btn-primary nav-cta">Apply Now</a>
+            <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- ===== PAGE HERO ===== -->
+    <header class="gal-hero">
+        <div class="gal-hero-overlay"></div>
+        <div class="gal-hero-content">
+            <p class="section-eyebrow light">Campus Life</p>
+            <h1 class="gal-hero-title">Our Gallery</h1>
+            <p class="gal-hero-sub">A glimpse into life at Luminary � where learning, culture and community come alive.
+            </p>
+        </div>
+    </header>
+
+    <!-- ===== FILTER TABS ===== -->
+    <div class="gal-filter-wrap">
+        <div class="gal-filters-scroll">
+            <div class="gal-filters container">
+                <button class="gal-filter active" data-filter="all">All</button>
+                <button class="gal-filter" data-filter="academics">Academics</button>
+                <button class="gal-filter" data-filter="sports">Maiden Interhouse</button>
+                <button class="gal-filter" data-filter="sports2">2nd Bi-Annual</button>
+                <button class="gal-filter" data-filter="arts">Arts &amp; Culture</button>
+                <button class="gal-filter" data-filter="events">Events</button>
+                <button class="gal-filter" data-filter="campus">Campus</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===== GALLERY GRID ===== -->
+    <main class="container gal-main">
+        <div class="gal-grid" id="galGrid">
+
+            <!-- ACADEMICS -->
+            <div class="gal-item" data-cat="academics">
+                <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=800&q=80"
+                    alt="Students in class" loading="lazy" />
+                <div class="gal-overlay">
+                    <span class="gal-cat">Academics</span>
+                    <p class="gal-caption">Collaborative learning in the classroom</p>
+                    <button class="gal-zoom" aria-label="View full image"><i class="fa-solid fa-expand"></i></button>
+                </div>
+            </div>
+
+            <div class="gal-item" data-cat="academics">
+                <img src="https://images.unsplash.com/photo-1427504494785-3a9ca7044f45?w=800&q=80" alt="Library study"
+                    loading="lazy" />
+                <div class="gal-overlay">
+                    <span class="gal-cat">Academics</span>
+                    <p class="gal-caption">Quiet study in our well-stocked library</p>
+                    <button class="gal-zoom" aria-label="View full image"><i class="fa-solid fa-expand"></i></button>
+                </div>
+            </div>
+
+            <div class="gal-item gal-item--wide" data-cat="academics">
+                <img src="https://images.unsplash.com/photo-1580582932707-520aed937b7b?w=1200&q=80" alt="Science lab"
+                    loading="lazy" />
+                <div class="gal-overlay">
+                    <span class="gal-cat">Academics</span>
+                    <p class="gal-caption">Hands-on experiments in our science laboratory</p>
+                    <button class="gal-zoom" aria-label="View full image"><i class="fa-solid fa-expand"></i></button>
+                </div>
+            </div>
+
+            <div class="gal-item" data-cat="academics">
+                <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?w=800&q=80"
+                    alt="Teacher and students" loading="lazy" />
+                <div class="gal-overlay">
+                    <span class="gal-cat">Academics</span>
+                    <p class="gal-caption">One-on-one mentorship with our faculty</p>
+                    <button class="gal-zoom" aria-label="View full image"><i class="fa-solid fa-expand"></i></button>
+                </div>
+            </div>
+
+            <!-- SPORTS � Luminary school sports photos -->
+            <!-- SPORTS -- Luminary school sports photos -->
+            <div class="gal-item gal-item--tall" data-cat="sports">
+                <img src="sports/img1 (1).jpeg" alt="Maiden Interhouse Sports" loading="lazy" />
+                <div class="gal-overlay">
+                    <span class="gal-cat">Sports</span>
+                    <p class="gal-caption">Maiden Interhouse Sports</p>
+                    <button class="gal-zoom" aria-label="View full image"><i class="fa-solid fa-expand"></i></button>
+                </div>
+            </div>
+            <div class="gal-item" data-cat="sports">
+                <img src="sports/img1 (2).jpeg" alt="Maiden Interhouse Sports" loading="lazy" />
+                <div class="gal-overlay">
+                    <span class="gal-cat">Sports</span>
+                    <p class="gal-caption">Maiden Interhouse Sports</p>
+                    <button class="gal-zoom" aria-label="View full image"><i class="fa-solid fa-expand"></i></button>
+                </div>
+            </div>
+            <div class="gal-item" data-cat="sports">
+                <img src="sports/img1 (3).jpeg" alt="Maiden Interhouse Sports" loading="lazy" />
+                <div class="gal-overlay">
+                    <span class="gal-cat">Sports</span>
+                    <p class="gal-caption">Maiden Interhouse Sports</p>
+                    <button class="gal-zoom" aria-label="View full image"><i class="fa-solid fa-expand"></i></button>
+                </div>
+            </div>
+            <div class="gal-item" data-cat="sports">
+                <img src="sports/img1 (4).jpeg" alt="Maiden Interhouse Sports" loading="lazy" />
+                <div class="gal-overlay">
+                    <span class="gal-cat">Sports</span>
+                    <p class="gal-caption">Maiden Interhouse Sports</p>
+                    <button class="gal-zoom" aria-label="View full image"><i class="fa-solid fa-expand"></i></button>
+                </div>
+            </div>
+            <div class="gal-item gal-item--wide" data-cat="sports">
+                <img src="sports/img1 (5).jpeg" alt="Maiden Interhouse Sports" loading="lazy" />
+                <div class="gal-overlay">
+                    <span class="gal-cat">Sports</span>
+                    <p class="gal-caption">Maiden Interhouse Sports</p>
+                    <button class="gal-zoom" aria-label="View full image"><i class="fa-solid fa-expand"></i></button>
+                </div>
+            </div>
+            <div class="gal-item" data-cat="sports">
+                <img src="sports/img1 (6).jpeg" alt="Maiden Interhouse Sports" loading="lazy" />
+                <div class="gal-overlay">
+                    <span class="gal-cat">Sports</span>
+                    <p class="gal-caption">Maiden Interhouse Sports</p>
+                    <button class="gal-zoom" aria-label="View full image"><i class="fa-solid fa-expand"></i></button>
+                </div>
+            </div>
+            <div class="gal-item" data-cat="sports">
+                <img src="sports/img1 (7).jpeg" alt="Maiden Interhouse Sports" loading="lazy" />
+                <div class="gal-overlay">
+                    <span class="gal-cat">Sports</span>
+                    <p class="gal-caption">Maiden Interhouse Sports</p>
+                    <button class="gal-zoom" aria-label="View full image"><i class="fa-solid fa-expand"></i></button>
+                </div>
+            </div>
+            <div class="gal-item gal-item--tall" data-cat="sports">
+                <img src="sports/img1 (8).jpeg" alt="Maiden Interhouse Sports" loading="lazy" />
+                <div class="gal-overlay">
+                    <span class="gal-cat">Sports</span>
+                    <p class="gal-caption">Maiden Interhouse Sports</p>
+                    <button class="gal-zoom" aria-label="View full image"><i class="fa-solid fa-expand"></i></button>
+                </div>
+            </div>
+            <div class="gal-item" data-cat="sports">
+                <img src="sports/img1 (9).jpeg" alt="Maiden Interhouse Sports" loading="lazy" />
+                <div class="gal-overlay">
+                    <span class="gal-cat">Sports</span>
+                    <p class="gal-caption">Maiden Interhouse Sports</p>
+                    <button class="gal-zoom" aria-label="View full image"><i class="fa-solid fa-expand"></i></button>
+                </div>
+            </div>
+            <div class="gal-item" data-cat="sports">
+                <img src="sports/img1 (10).jpeg" alt="Maiden Interhouse Sports" loading="lazy" />
+                <div class="gal-overlay">
+                    <span class="gal-cat">Sports</span>
+                    <p class="gal-caption">Maiden Interhouse Sports</p>
+                    <button class="gal-zoom" aria-label="View full image"><i class="fa-solid fa-expand"></i></button>
+                </div>
+            </div>
+            <div class="gal-item" data-cat="sports">
+                <img src="sports/img1 (11).jpeg" alt="Maiden Interhouse Sports" loading="lazy" />
+                <div class="gal-overlay">
+                    <span class="gal-cat">Sports</span>
+                    <p class="gal-caption">Maiden Interhouse Sports</p>
+                    <button class="gal-zoom" aria-label="View full image"><i class="fa-solid fa-expand"></i></button>
+                </div>
+            </div>
+            <div class="gal-item gal-item--wide" data-cat="sports">
+                <img src="sports/img1 (12).jpeg" alt="Maiden Interhouse Sports" loading="lazy" />
+                <div class="gal-overlay">
+                    <span class="gal-cat">Sports</span>
+                    <p class="gal-caption">Maiden Interhouse Sports</p>
+                    <button class="gal-zoom" aria-label="View full image"><i class="fa-solid fa-expand"></i></button>
+                </div>
+            </div>
+            <div class="gal-item" data-cat="sports">
+                <img src="sports/img1 (13).jpeg" alt="Maiden Interhouse Sports" loading="lazy" />
+                <div class="gal-overlay">
+                    <span class="gal-cat">Sports</span>
+                    <p class="gal-caption">Maiden Interhouse Sports</p>
+                    <button class="gal-zoom" aria-label="View full image"><i class="fa-solid fa-expand"></i></button>
+                </div>
+            </div>
+            <div class="gal-item" data-cat="sports">
+                <img src="sports/img1 (14).jpeg" alt="Maiden Interhouse Sports" loading="lazy" />
+                <div class="gal-overlay">
+                    <span class="gal-cat">Sports</span>
+                    <p class="gal-caption">Maiden Interhouse Sports</p>
+                    <button class="gal-zoom" aria-label="View full image"><i class="fa-solid fa-expand"></i></button>
+                </div>
+            </div>
+            <div class="gal-item gal-item--tall" data-cat="sports">
+                <img src="sports/img1 (15).jpeg" alt="Maiden Interhouse Sports" loading="lazy" />
+                <div class="gal-overlay">
+                    <span class="gal-cat">Sports</span>
+                    <p class="gal-caption">Maiden Interhouse Sports</p>
+                    <button class="gal-zoom" aria-label="View full image"><i class="fa-solid fa-expand"></i></button>
+                </div>
+            </div>
+            <div class="gal-item" data-cat="sports">
+                <img src="sports/img1 (16).jpeg" alt="Maiden Interhouse Sports" loading="lazy" />
+                <div class="gal-overlay">
+                    <span class="gal-cat">Sports</span>
+                    <p class="gal-caption">Maiden Interhouse Sports</p>
+                    <button class="gal-zoom" aria-label="View full image"><i class="fa-solid fa-expand"></i></button>
+                </div>
+            </div>
+            <div class="gal-item" data-cat="sports">
+                <img src="sports/img1 (17).jpeg" alt="Maiden Interhouse Sports" loading="lazy" />
+                <div class="gal-overlay">
+                    <span class="gal-cat">Sports</span>
+                    <p class="gal-caption">Maiden Interhouse Sports</p>
+                    <button class="gal-zoom" aria-label="View full image"><i class="fa-solid fa-expand"></i></button>
+                </div>
+            </div>
+            <div class="gal-item" data-cat="sports">
+                <img src="sports/img1 (18).jpeg" alt="Maiden Interhouse Sports" loading="lazy" />
+                <div class="gal-overlay">
+                    <span class="gal-cat">Sports</span>
+                    <p class="gal-caption">Maiden Interhouse Sports</p>
+                    <button class="gal-zoom" aria-label="View full image"><i class="fa-solid fa-expand"></i></button>
+                </div>
+            </div>
+            <div class="gal-item gal-item--wide" data-cat="sports">
+                <img src="sports/img1 (19).jpeg" alt="Maiden Interhouse Sports" loading="lazy" />
+                <div class="gal-overlay">
+                    <span class="gal-cat">Sports</span>
+                    <p class="gal-caption">Maiden Interhouse Sports</p>
+                    <button class="gal-zoom" aria-label="View full image"><i class="fa-solid fa-expand"></i></button>
+                </div>
+            </div>
+            <div class="gal-item" data-cat="sports">
+                <img src="sports/img1 (20).jpeg" alt="Maiden Interhouse Sports" loading="lazy" />
+                <div class="gal-overlay">
+                    <span class="gal-cat">Sports</span>
+                    <p class="gal-caption">Maiden Interhouse Sports</p>
+                    <button class="gal-zoom" aria-label="View full image"><i class="fa-solid fa-expand"></i></button>
+                </div>
+            </div>
+            <div class="gal-item" data-cat="sports">
+                <img src="sports/img1 (21).jpeg" alt="Maiden Interhouse Sports" loading="lazy" />
+                <div class="gal-overlay">
+                    <span class="gal-cat">Sports</span>
+                    <p class="gal-caption">Maiden Interhouse Sports</p>
+                    <button class="gal-zoom" aria-label="View full image"><i class="fa-solid fa-expand"></i></button>
+                </div>
+            </div>
+            <div class="gal-item gal-item--tall" data-cat="sports">
+                <img src="sports/img1 (22).jpeg" alt="Maiden Interhouse Sports" loading="lazy" />
+                <div class="gal-overlay">
+                    <span class="gal-cat">Sports</span>
+                    <p class="gal-caption">Maiden Interhouse Sports</p>
+                    <button class="gal-zoom" aria-label="View full image"><i class="fa-solid fa-expand"></i></button>
+                </div>
+            </div>
+            <div class="gal-item" data-cat="sports">
+                <img src="sports/img1 (23).jpeg" alt="Maiden Interhouse Sports" loading="lazy" />
+                <div class="gal-overlay">
+                    <span class="gal-cat">Sports</span>
+                    <p class="gal-caption">Maiden Interhouse Sports</p>
+                    <button class="gal-zoom" aria-label="View full image"><i class="fa-solid fa-expand"></i></button>
+                </div>
+            </div>
+            <div class="gal-item" data-cat="sports">
+                <img src="sports/img1 (24).jpeg" alt="Maiden Interhouse Sports" loading="lazy" />
+                <div class="gal-overlay">
+                    <span class="gal-cat">Sports</span>
+                    <p class="gal-caption">Maiden Interhouse Sports</p>
+                    <button class="gal-zoom" aria-label="View full image"><i class="fa-solid fa-expand"></i></button>
+                </div>
+            </div>
+            <div class="gal-item" data-cat="sports">
+                <img src="sports/img1 (25).jpeg" alt="Maiden Interhouse Sports" loading="lazy" />
+                <div class="gal-overlay">
+                    <span class="gal-cat">Sports</span>
+                    <p class="gal-caption">Maiden Interhouse Sports</p>
+                    <button class="gal-zoom" aria-label="View full image"><i class="fa-solid fa-expand"></i></button>
+                </div>
+            </div>
+            <div class="gal-item gal-item--wide" data-cat="sports">
+                <img src="sports/img1 (26).jpeg" alt="Maiden Interhouse Sports" loading="lazy" />
+                <div class="gal-overlay">
+                    <span class="gal-cat">Sports</span>
+                    <p class="gal-caption">Maiden Interhouse Sports</p>
+                    <button class="gal-zoom" aria-label="View full image"><i class="fa-solid fa-expand"></i></button>
+                </div>
+            </div>
+            <div class="gal-item" data-cat="sports">
+                <img src="sports/img1 (27).jpeg" alt="Maiden Interhouse Sports" loading="lazy" />
+                <div class="gal-overlay">
+                    <span class="gal-cat">Sports</span>
+                    <p class="gal-caption">Maiden Interhouse Sports</p>
+                    <button class="gal-zoom" aria-label="View full image"><i class="fa-solid fa-expand"></i></button>
+                </div>
+            </div>
+            <div class="gal-item" data-cat="sports">
+                <img src="sports/img1 (28).jpeg" alt="Maiden Interhouse Sports" loading="lazy" />
+                <div class="gal-overlay">
+                    <span class="gal-cat">Sports</span>
+                    <p class="gal-caption">Maiden Interhouse Sports</p>
+                    <button class="gal-zoom" aria-label="View full image"><i class="fa-solid fa-expand"></i></button>
+                </div>
+            </div>
+            <div class="gal-item gal-item--tall" data-cat="sports">
+                <img src="sports/img1 (29).jpeg" alt="Maiden Interhouse Sports" loading="lazy" />
+                <div class="gal-overlay">
+                    <span class="gal-cat">Sports</span>
+                    <p class="gal-caption">Maiden Interhouse Sports</p>
+                    <button class="gal-zoom" aria-label="View full image"><i class="fa-solid fa-expand"></i></button>
+                </div>
+            </div>
+            <div class="gal-item" data-cat="sports">
+                <img src="sports/img1 (30).jpeg" alt="Maiden Interhouse Sports" loading="lazy" />
+                <div class="gal-overlay">
+                    <span class="gal-cat">Sports</span>
+                    <p class="gal-caption">Maiden Interhouse Sports</p>
+                    <button class="gal-zoom" aria-label="View full image"><i class="fa-solid fa-expand"></i></button>
+                </div>
+            </div>
+            <div class="gal-item" data-cat="sports">
+                <img src="sports/img1 (31).jpeg" alt="Maiden Interhouse Sports" loading="lazy" />
+                <div class="gal-overlay">
+                    <span class="gal-cat">Sports</span>
+                    <p class="gal-caption">Maiden Interhouse Sports</p>
+                    <button class="gal-zoom" aria-label="View full image"><i class="fa-solid fa-expand"></i></button>
+                </div>
+            </div>
+            <div class="gal-item" data-cat="sports">
+                <img src="sports/img1 (32).jpeg" alt="Maiden Interhouse Sports" loading="lazy" />
+                <div class="gal-overlay">
+                    <span class="gal-cat">Sports</span>
+                    <p class="gal-caption">Maiden Interhouse Sports</p>
+                    <button class="gal-zoom" aria-label="View full image"><i class="fa-solid fa-expand"></i></button>
+                </div>
+            </div>
+            <div class="gal-item gal-item--wide" data-cat="sports">
+                <img src="sports/img1 (33).jpeg" alt="Maiden Interhouse Sports" loading="lazy" />
+                <div class="gal-overlay">
+                    <span class="gal-cat">Sports</span>
+                    <p class="gal-caption">Maiden Interhouse Sports</p>
+                    <button class="gal-zoom" aria-label="View full image"><i class="fa-solid fa-expand"></i></button>
+                </div>
+            </div>
+            <div class="gal-item" data-cat="sports">
+                <img src="sports/img1 (34).jpeg" alt="Maiden Interhouse Sports" loading="lazy" />
+                <div class="gal-overlay">
+                    <span class="gal-cat">Sports</span>
+                    <p class="gal-caption">Maiden Interhouse Sports</p>
+                    <button class="gal-zoom" aria-label="View full image"><i class="fa-solid fa-expand"></i></button>
+                </div>
+            </div>
+            <div class="gal-item" data-cat="sports">
+                <img src="sports/img1 (35).jpeg" alt="Maiden Interhouse Sports" loading="lazy" />
+                <div class="gal-overlay">
+                    <span class="gal-cat">Sports</span>
+                    <p class="gal-caption">Maiden Interhouse Sports</p>
+                    <button class="gal-zoom" aria-label="View full image"><i class="fa-solid fa-expand"></i></button>
+                </div>
+            </div>
+            <div class="gal-item gal-item--tall" data-cat="sports">
+                <img src="sports/img1 (36).jpeg" alt="Maiden Interhouse Sports" loading="lazy" />
+                <div class="gal-overlay">
+                    <span class="gal-cat">Sports</span>
+                    <p class="gal-caption">Maiden Interhouse Sports</p>
+                    <button class="gal-zoom" aria-label="View full image"><i class="fa-solid fa-expand"></i></button>
+                </div>
+            </div>
+            <div class="gal-item" data-cat="sports">
+                <img src="sports/img1 (37).jpeg" alt="Maiden Interhouse Sports" loading="lazy" />
+                <div class="gal-overlay">
+                    <span class="gal-cat">Sports</span>
+                    <p class="gal-caption">Maiden Interhouse Sports</p>
+                    <button class="gal-zoom" aria-label="View full image"><i class="fa-solid fa-expand"></i></button>
+                </div>
+            </div>
+            <div class="gal-item" data-cat="sports">
+                <img src="sports/img1 (38).jpeg" alt="Maiden Interhouse Sports" loading="lazy" />
+                <div class="gal-overlay">
+                    <span class="gal-cat">Sports</span>
+                    <p class="gal-caption">Maiden Interhouse Sports</p>
+                    <button class="gal-zoom" aria-label="View full image"><i class="fa-solid fa-expand"></i></button>
+                </div>
+            </div>
+            <div class="gal-item" data-cat="sports">
+                <img src="sports/img1 (39).jpeg" alt="Maiden Interhouse Sports" loading="lazy" />
+                <div class="gal-overlay">
+                    <span class="gal-cat">Sports</span>
+                    <p class="gal-caption">Maiden Interhouse Sports</p>
+                    <button class="gal-zoom" aria-label="View full image"><i class="fa-solid fa-expand"></i></button>
+                </div>
+            </div>
+            <div class="gal-item gal-item--wide" data-cat="sports">
+                <img src="sports/img1 (40).jpeg" alt="Maiden Interhouse Sports" loading="lazy" />
+                <div class="gal-overlay">
+                    <span class="gal-cat">Sports</span>
+                    <p class="gal-caption">Maiden Interhouse Sports</p>
+                    <button class="gal-zoom" aria-label="View full image"><i class="fa-solid fa-expand"></i></button>
+                </div>
+            </div>
+            <div class="gal-item" data-cat="sports">
+                <img src="sports/img1 (41).jpeg" alt="Maiden Interhouse Sports" loading="lazy" />
+                <div class="gal-overlay">
+                    <span class="gal-cat">Sports</span>
+                    <p class="gal-caption">Maiden Interhouse Sports</p>
+                    <button class="gal-zoom" aria-label="View full image"><i class="fa-solid fa-expand"></i></button>
+                </div>
+            </div>
+            <div class="gal-item" data-cat="sports">
+                <img src="sports/img1 (42).jpeg" alt="Maiden Interhouse Sports" loading="lazy" />
+                <div class="gal-overlay">
+                    <span class="gal-cat">Sports</span>
+                    <p class="gal-caption">Maiden Interhouse Sports</p>
+                    <button class="gal-zoom" aria-label="View full image"><i class="fa-solid fa-expand"></i></button>
+                </div>
+            </div>
+            <div class="gal-item gal-item--tall" data-cat="sports">
+                <img src="sports/img1 (43).jpeg" alt="Maiden Interhouse Sports" loading="lazy" />
+                <div class="gal-overlay">
+                    <span class="gal-cat">Sports</span>
+                    <p class="gal-caption">Maiden Interhouse Sports</p>
+                    <button class="gal-zoom" aria-label="View full image"><i class="fa-solid fa-expand"></i></button>
+                </div>
+            </div>
+            <div class="gal-item" data-cat="sports">
+                <img src="sports/img1 (44).jpeg" alt="Maiden Interhouse Sports" loading="lazy" />
+                <div class="gal-overlay">
+                    <span class="gal-cat">Sports</span>
+                    <p class="gal-caption">Maiden Interhouse Sports</p>
+                    <button class="gal-zoom" aria-label="View full image"><i class="fa-solid fa-expand"></i></button>
+                </div>
+            </div>
+            <div class="gal-item" data-cat="sports">
+                <img src="sports/img1 (45).jpeg" alt="Maiden Interhouse Sports" loading="lazy" />
+                <div class="gal-overlay">
+                    <span class="gal-cat">Sports</span>
+                    <p class="gal-caption">Maiden Interhouse Sports</p>
+                    <button class="gal-zoom" aria-label="View full image"><i class="fa-solid fa-expand"></i></button>
+                </div>
+            </div>
+            <div class="gal-item" data-cat="sports">
+                <img src="sports/img1 (46).jpeg" alt="Maiden Interhouse Sports" loading="lazy" />
+                <div class="gal-overlay">
+                    <span class="gal-cat">Sports</span>
+                    <p class="gal-caption">Maiden Interhouse Sports</p>
+                    <button class="gal-zoom" aria-label="View full image"><i class="fa-solid fa-expand"></i></button>
+                </div>
+            </div>
+            <div class="gal-item gal-item--wide" data-cat="sports">
+                <img src="sports/img1 (47).jpeg" alt="Maiden Interhouse Sports" loading="lazy" />
+                <div class="gal-overlay">
+                    <span class="gal-cat">Sports</span>
+                    <p class="gal-caption">Maiden Interhouse Sports</p>
+                    <button class="gal-zoom" aria-label="View full image"><i class="fa-solid fa-expand"></i></button>
+                </div>
+            </div>
+            <div class="gal-item" data-cat="sports">
+                <img src="sports/img1 (48).jpeg" alt="Maiden Interhouse Sports" loading="lazy" />
+                <div class="gal-overlay">
+                    <span class="gal-cat">Sports</span>
+                    <p class="gal-caption">Maiden Interhouse Sports</p>
+                    <button class="gal-zoom" aria-label="View full image"><i class="fa-solid fa-expand"></i></button>
+                </div>
+            </div>
+            <div class="gal-item" data-cat="sports">
+                <img src="sports/img1 (49).jpeg" alt="Maiden Interhouse Sports" loading="lazy" />
+                <div class="gal-overlay">
+                    <span class="gal-cat">Sports</span>
+                    <p class="gal-caption">Maiden Interhouse Sports</p>
+                    <button class="gal-zoom" aria-label="View full image"><i class="fa-solid fa-expand"></i></button>
+                </div>
+            </div>
+            <div class="gal-item gal-item--tall" data-cat="sports">
+                <img src="sports/img1 (50).jpeg" alt="Maiden Interhouse Sports" loading="lazy" />
+                <div class="gal-overlay">
+                    <span class="gal-cat">Sports</span>
+                    <p class="gal-caption">Maiden Interhouse Sports</p>
+                    <button class="gal-zoom" aria-label="View full image"><i class="fa-solid fa-expand"></i></button>
+                </div>
+            </div>
+            <div class="gal-item" data-cat="sports">
+                <img src="sports/img1 (51).jpeg" alt="Maiden Interhouse Sports" loading="lazy" />
+                <div class="gal-overlay">
+                    <span class="gal-cat">Sports</span>
+                    <p class="gal-caption">Maiden Interhouse Sports</p>
+                    <button class="gal-zoom" aria-label="View full image"><i class="fa-solid fa-expand"></i></button>
+                </div>
+            </div>
+            <div class="gal-item" data-cat="sports">
+                <img src="sports/img1 (52).jpeg" alt="Maiden Interhouse Sports" loading="lazy" />
+                <div class="gal-overlay">
+                    <span class="gal-cat">Sports</span>
+                    <p class="gal-caption">Maiden Interhouse Sports</p>
+                    <button class="gal-zoom" aria-label="View full image"><i class="fa-solid fa-expand"></i></button>
+                </div>
+            </div>
+            <div class="gal-item" data-cat="sports">
+                <img src="sports/img1 (53).jpeg" alt="Maiden Interhouse Sports" loading="lazy" />
+                <div class="gal-overlay">
+                    <span class="gal-cat">Sports</span>
+                    <p class="gal-caption">Maiden Interhouse Sports</p>
+                    <button class="gal-zoom" aria-label="View full image"><i class="fa-solid fa-expand"></i></button>
+                </div>
+            </div>
+            <div class="gal-item gal-item--wide" data-cat="sports">
+                <img src="sports/img1 (54).jpeg" alt="Maiden Interhouse Sports" loading="lazy" />
+                <div class="gal-overlay">
+                    <span class="gal-cat">Sports</span>
+                    <p class="gal-caption">Maiden Interhouse Sports</p>
+                    <button class="gal-zoom" aria-label="View full image"><i class="fa-solid fa-expand"></i></button>
+                </div>
+            </div>
+            <div class="gal-item" data-cat="sports">
+                <img src="sports/img1 (55).jpeg" alt="Maiden Interhouse Sports" loading="lazy" />
+                <div class="gal-overlay">
+                    <span class="gal-cat">Sports</span>
+                    <p class="gal-caption">Maiden Interhouse Sports</p>
+                    <button class="gal-zoom" aria-label="View full image"><i class="fa-solid fa-expand"></i></button>
+                </div>
+            </div>
+            <div class="gal-item" data-cat="sports">
+                <img src="sports/img1 (56).jpeg" alt="Maiden Interhouse Sports" loading="lazy" />
+                <div class="gal-overlay">
+                    <span class="gal-cat">Sports</span>
+                    <p class="gal-caption">Maiden Interhouse Sports</p>
+                    <button class="gal-zoom" aria-label="View full image"><i class="fa-solid fa-expand"></i></button>
+                </div>
+            </div>
+            <div class="gal-item gal-item--tall" data-cat="sports">
+                <img src="sports/img1 (57).jpeg" alt="Maiden Interhouse Sports" loading="lazy" />
+                <div class="gal-overlay">
+                    <span class="gal-cat">Sports</span>
+                    <p class="gal-caption">Maiden Interhouse Sports</p>
+                    <button class="gal-zoom" aria-label="View full image"><i class="fa-solid fa-expand"></i></button>
+                </div>
+            </div>
+            <div class="gal-item" data-cat="sports">
+                <img src="sports/img1 (58).jpeg" alt="Maiden Interhouse Sports" loading="lazy" />
+                <div class="gal-overlay">
+                    <span class="gal-cat">Sports</span>
+                    <p class="gal-caption">Maiden Interhouse Sports</p>
+                    <button class="gal-zoom" aria-label="View full image"><i class="fa-solid fa-expand"></i></button>
+                </div>
+            </div>
+            <div class="gal-item" data-cat="sports">
+                <img src="sports/img1 (59).jpeg" alt="Maiden Interhouse Sports" loading="lazy" />
+                <div class="gal-overlay">
+                    <span class="gal-cat">Sports</span>
+                    <p class="gal-caption">Maiden Interhouse Sports</p>
+                    <button class="gal-zoom" aria-label="View full image"><i class="fa-solid fa-expand"></i></button>
+                </div>
+            </div>
+            <div class="gal-item" data-cat="sports">
+                <img src="sports/img1 (60).jpeg" alt="Maiden Interhouse Sports" loading="lazy" />
+                <div class="gal-overlay">
+                    <span class="gal-cat">Sports</span>
+                    <p class="gal-caption">Maiden Interhouse Sports</p>
+                    <button class="gal-zoom" aria-label="View full image"><i class="fa-solid fa-expand"></i></button>
+                </div>
+            </div>
+            <div class="gal-item gal-item--wide" data-cat="sports">
+                <img src="sports/img1 (61).jpeg" alt="Maiden Interhouse Sports" loading="lazy" />
+                <div class="gal-overlay">
+                    <span class="gal-cat">Sports</span>
+                    <p class="gal-caption">Maiden Interhouse Sports</p>
+                    <button class="gal-zoom" aria-label="View full image"><i class="fa-solid fa-expand"></i></button>
+                </div>
+            </div>
+            <div class="gal-item" data-cat="sports">
+                <img src="sports/img1 (62).jpeg" alt="Maiden Interhouse Sports" loading="lazy" />
+                <div class="gal-overlay">
+                    <span class="gal-cat">Sports</span>
+                    <p class="gal-caption">Maiden Interhouse Sports</p>
+                    <button class="gal-zoom" aria-label="View full image"><i class="fa-solid fa-expand"></i></button>
+                </div>
+            </div>
+            <div class="gal-item" data-cat="sports">
+                <img src="sports/img1 (63).jpeg" alt="Maiden Interhouse Sports" loading="lazy" />
+                <div class="gal-overlay">
+                    <span class="gal-cat">Sports</span>
+                    <p class="gal-caption">Maiden Interhouse Sports</p>
+                    <button class="gal-zoom" aria-label="View full image"><i class="fa-solid fa-expand"></i></button>
+                </div>
+            </div>
+            <div class="gal-item gal-item--tall" data-cat="sports">
+                <img src="sports/img1 (64).jpeg" alt="Maiden Interhouse Sports" loading="lazy" />
+                <div class="gal-overlay">
+                    <span class="gal-cat">Sports</span>
+                    <p class="gal-caption">Maiden Interhouse Sports</p>
+                    <button class="gal-zoom" aria-label="View full image"><i class="fa-solid fa-expand"></i></button>
+                </div>
+            </div>
+            <div class="gal-item" data-cat="sports">
+                <img src="sports/img1 (65).jpeg" alt="Maiden Interhouse Sports" loading="lazy" />
+                <div class="gal-overlay">
+                    <span class="gal-cat">Sports</span>
+                    <p class="gal-caption">Maiden Interhouse Sports</p>
+                    <button class="gal-zoom" aria-label="View full image"><i class="fa-solid fa-expand"></i></button>
+                </div>
+            </div>
+            <div class="gal-item" data-cat="sports">
+                <img src="sports/img1 (66).jpeg" alt="Maiden Interhouse Sports" loading="lazy" />
+                <div class="gal-overlay">
+                    <span class="gal-cat">Sports</span>
+                    <p class="gal-caption">Maiden Interhouse Sports</p>
+                    <button class="gal-zoom" aria-label="View full image"><i class="fa-solid fa-expand"></i></button>
+                </div>
+            </div>
+            <div class="gal-item" data-cat="sports">
+                <img src="sports/img1 (67).jpeg" alt="Maiden Interhouse Sports" loading="lazy" />
+                <div class="gal-overlay">
+                    <span class="gal-cat">Sports</span>
+                    <p class="gal-caption">Maiden Interhouse Sports</p>
+                    <button class="gal-zoom" aria-label="View full image"><i class="fa-solid fa-expand"></i></button>
+                </div>
+            </div>
+            <div class="gal-item gal-item--wide" data-cat="sports">
+                <img src="sports/img1 (68).jpeg" alt="Maiden Interhouse Sports" loading="lazy" />
+                <div class="gal-overlay">
+                    <span class="gal-cat">Sports</span>
+                    <p class="gal-caption">Maiden Interhouse Sports</p>
+                    <button class="gal-zoom" aria-label="View full image"><i class="fa-solid fa-expand"></i></button>
+                </div>
+            </div>
+            <div class="gal-item" data-cat="sports">
+                <img src="sports/img1 (69).jpeg" alt="Maiden Interhouse Sports" loading="lazy" />
+                <div class="gal-overlay">
+                    <span class="gal-cat">Sports</span>
+                    <p class="gal-caption">Maiden Interhouse Sports</p>
+                    <button class="gal-zoom" aria-label="View full image"><i class="fa-solid fa-expand"></i></button>
+                </div>
+            </div>
+            <div class="gal-item" data-cat="sports">
+                <img src="sports/img1 (70).jpeg" alt="Maiden Interhouse Sports" loading="lazy" />
+                <div class="gal-overlay">
+                    <span class="gal-cat">Sports</span>
+                    <p class="gal-caption">Maiden Interhouse Sports</p>
+                    <button class="gal-zoom" aria-label="View full image"><i class="fa-solid fa-expand"></i></button>
+                </div>
+            </div>
+            <div class="gal-item gal-item--tall" data-cat="sports">
+                <img src="sports/img1 (71).jpeg" alt="Maiden Interhouse Sports" loading="lazy" />
+                <div class="gal-overlay">
+                    <span class="gal-cat">Sports</span>
+                    <p class="gal-caption">Maiden Interhouse Sports</p>
+                    <button class="gal-zoom" aria-label="View full image"><i class="fa-solid fa-expand"></i></button>
+                </div>
+            </div>
+            <div class="gal-item" data-cat="sports">
+                <img src="sports/img1 (72).jpeg" alt="Maiden Interhouse Sports" loading="lazy" />
+                <div class="gal-overlay">
+                    <span class="gal-cat">Sports</span>
+                    <p class="gal-caption">Maiden Interhouse Sports</p>
+                    <button class="gal-zoom" aria-label="View full image"><i class="fa-solid fa-expand"></i></button>
+                </div>
+            </div>
+            <div class="gal-item" data-cat="sports">
+                <img src="sports/img1 (73).jpeg" alt="Maiden Interhouse Sports" loading="lazy" />
+                <div class="gal-overlay">
+                    <span class="gal-cat">Sports</span>
+                    <p class="gal-caption">Maiden Interhouse Sports</p>
+                    <button class="gal-zoom" aria-label="View full image"><i class="fa-solid fa-expand"></i></button>
+                </div>
+            </div>
+            <div class="gal-item" data-cat="sports">
+                <img src="sports/img1 (74).jpeg" alt="Maiden Interhouse Sports" loading="lazy" />
+                <div class="gal-overlay">
+                    <span class="gal-cat">Sports</span>
+                    <p class="gal-caption">Maiden Interhouse Sports</p>
+                    <button class="gal-zoom" aria-label="View full image"><i class="fa-solid fa-expand"></i></button>
+                </div>
+            </div>
+            <div class="gal-item gal-item--wide" data-cat="sports">
+                <img src="sports/img1 (75).jpeg" alt="Maiden Interhouse Sports" loading="lazy" />
+                <div class="gal-overlay">
+                    <span class="gal-cat">Sports</span>
+                    <p class="gal-caption">Maiden Interhouse Sports</p>
+                    <button class="gal-zoom" aria-label="View full image"><i class="fa-solid fa-expand"></i></button>
+                </div>
+            </div>
+            <div class="gal-item" data-cat="sports">
+                <img src="sports/img1 (76).jpeg" alt="Maiden Interhouse Sports" loading="lazy" />
+                <div class="gal-overlay">
+                    <span class="gal-cat">Sports</span>
+                    <p class="gal-caption">Maiden Interhouse Sports</p>
+                    <button class="gal-zoom" aria-label="View full image"><i class="fa-solid fa-expand"></i></button>
+                </div>
+            </div>
+            <div class="gal-item" data-cat="sports">
+                <img src="sports/img1 (77).jpeg" alt="Maiden Interhouse Sports" loading="lazy" />
+                <div class="gal-overlay">
+                    <span class="gal-cat">Sports</span>
+                    <p class="gal-caption">Maiden Interhouse Sports</p>
+                    <button class="gal-zoom" aria-label="View full image"><i class="fa-solid fa-expand"></i></button>
+                </div>
+            </div>
+            <div class="gal-item gal-item--tall" data-cat="sports">
+                <img src="sports/img1 (78).jpeg" alt="Maiden Interhouse Sports" loading="lazy" />
+                <div class="gal-overlay">
+                    <span class="gal-cat">Sports</span>
+                    <p class="gal-caption">Maiden Interhouse Sports</p>
+                    <button class="gal-zoom" aria-label="View full image"><i class="fa-solid fa-expand"></i></button>
+                </div>
+            </div>
+            <div class="gal-item" data-cat="sports">
+                <img src="sports/img1 (79).jpeg" alt="Maiden Interhouse Sports" loading="lazy" />
+                <div class="gal-overlay">
+                    <span class="gal-cat">Sports</span>
+                    <p class="gal-caption">Maiden Interhouse Sports</p>
+                    <button class="gal-zoom" aria-label="View full image"><i class="fa-solid fa-expand"></i></button>
+                </div>
+            </div>
+            <div class="gal-item" data-cat="sports">
+                <img src="sports/img1 (80).jpeg" alt="Maiden Interhouse Sports" loading="lazy" />
+                <div class="gal-overlay">
+                    <span class="gal-cat">Sports</span>
+                    <p class="gal-caption">Maiden Interhouse Sports</p>
+                    <button class="gal-zoom" aria-label="View full image"><i class="fa-solid fa-expand"></i></button>
+                </div>
+            </div>
+            <div class="gal-item" data-cat="sports">
+                <img src="sports/img1 (81).jpeg" alt="Maiden Interhouse Sports" loading="lazy" />
+                <div class="gal-overlay">
+                    <span class="gal-cat">Sports</span>
+                    <p class="gal-caption">Maiden Interhouse Sports</p>
+                    <button class="gal-zoom" aria-label="View full image"><i class="fa-solid fa-expand"></i></button>
+                </div>
+            </div>
+            <div class="gal-item gal-item--wide" data-cat="sports">
+                <img src="sports/img1 (82).jpeg" alt="Maiden Interhouse Sports" loading="lazy" />
+                <div class="gal-overlay">
+                    <span class="gal-cat">Sports</span>
+                    <p class="gal-caption">Maiden Interhouse Sports</p>
+                    <button class="gal-zoom" aria-label="View full image"><i class="fa-solid fa-expand"></i></button>
+                </div>
+            </div>
+            <div class="gal-item" data-cat="sports">
+                <img src="sports/img1 (83).jpeg" alt="Maiden Interhouse Sports" loading="lazy" />
+                <div class="gal-overlay">
+                    <span class="gal-cat">Sports</span>
+                    <p class="gal-caption">Maiden Interhouse Sports</p>
+                    <button class="gal-zoom" aria-label="View full image"><i class="fa-solid fa-expand"></i></button>
+                </div>
+            </div>
+            <div class="gal-item" data-cat="sports">
+                <img src="sports/img1 (84).jpeg" alt="Maiden Interhouse Sports" loading="lazy" />
+                <div class="gal-overlay">
+                    <span class="gal-cat">Sports</span>
+                    <p class="gal-caption">Maiden Interhouse Sports</p>
+                    <button class="gal-zoom" aria-label="View full image"><i class="fa-solid fa-expand"></i></button>
+                </div>
+            </div>
+            <div class="gal-item gal-item--tall" data-cat="sports">
+                <img src="sports/img1 (85).jpeg" alt="Maiden Interhouse Sports" loading="lazy" />
+                <div class="gal-overlay">
+                    <span class="gal-cat">Sports</span>
+                    <p class="gal-caption">Maiden Interhouse Sports</p>
+                    <button class="gal-zoom" aria-label="View full image"><i class="fa-solid fa-expand"></i></button>
+                </div>
+            </div>
+            <div class="gal-item" data-cat="sports">
+                <img src="sports/img1 (86).jpeg" alt="Maiden Interhouse Sports" loading="lazy" />
+                <div class="gal-overlay">
+                    <span class="gal-cat">Sports</span>
+                    <p class="gal-caption">Maiden Interhouse Sports</p>
+                    <button class="gal-zoom" aria-label="View full image"><i class="fa-solid fa-expand"></i></button>
+                </div>
+            </div>
+            <div class="gal-item" data-cat="sports">
+                <img src="sports/img1 (87).jpeg" alt="Maiden Interhouse Sports" loading="lazy" />
+                <div class="gal-overlay">
+                    <span class="gal-cat">Sports</span>
+                    <p class="gal-caption">Maiden Interhouse Sports</p>
+                    <button class="gal-zoom" aria-label="View full image"><i class="fa-solid fa-expand"></i></button>
+                </div>
+            </div>
+            <div class="gal-item" data-cat="sports">
+                <img src="sports/img1 (88).jpeg" alt="Maiden Interhouse Sports" loading="lazy" />
+                <div class="gal-overlay">
+                    <span class="gal-cat">Sports</span>
+                    <p class="gal-caption">Maiden Interhouse Sports</p>
+                    <button class="gal-zoom" aria-label="View full image"><i class="fa-solid fa-expand"></i></button>
+                </div>
+            </div>
+            <div class="gal-item gal-item--wide" data-cat="sports">
+                <img src="sports/img1 (89).jpeg" alt="Maiden Interhouse Sports" loading="lazy" />
+                <div class="gal-overlay">
+                    <span class="gal-cat">Sports</span>
+                    <p class="gal-caption">Maiden Interhouse Sports</p>
+                    <button class="gal-zoom" aria-label="View full image"><i class="fa-solid fa-expand"></i></button>
+                </div>
+            </div>
+            <div class="gal-item" data-cat="sports">
+                <img src="sports/img1 (90).jpeg" alt="Maiden Interhouse Sports" loading="lazy" />
+                <div class="gal-overlay">
+                    <span class="gal-cat">Sports</span>
+                    <p class="gal-caption">Maiden Interhouse Sports</p>
+                    <button class="gal-zoom" aria-label="View full image"><i class="fa-solid fa-expand"></i></button>
+                </div>
+            </div>
+            <div class="gal-item" data-cat="sports">
+                <img src="sports/img1 (91).jpeg" alt="Maiden Interhouse Sports" loading="lazy" />
+                <div class="gal-overlay">
+                    <span class="gal-cat">Sports</span>
+                    <p class="gal-caption">Maiden Interhouse Sports</p>
+                    <button class="gal-zoom" aria-label="View full image"><i class="fa-solid fa-expand"></i></button>
+                </div>
+            </div>
+            <div class="gal-item gal-item--tall" data-cat="sports">
+                <img src="sports/img1 (92).jpeg" alt="Maiden Interhouse Sports" loading="lazy" />
+                <div class="gal-overlay">
+                    <span class="gal-cat">Sports</span>
+                    <p class="gal-caption">Maiden Interhouse Sports</p>
+                    <button class="gal-zoom" aria-label="View full image"><i class="fa-solid fa-expand"></i></button>
+                </div>
+            </div>
+            <div class="gal-item" data-cat="sports">
+                <img src="sports/img1 (93).jpeg" alt="Maiden Interhouse Sports" loading="lazy" />
+                <div class="gal-overlay">
+                    <span class="gal-cat">Sports</span>
+                    <p class="gal-caption">Maiden Interhouse Sports</p>
+                    <button class="gal-zoom" aria-label="View full image"><i class="fa-solid fa-expand"></i></button>
+                </div>
+            </div>
+            <div class="gal-item" data-cat="sports">
+                <img src="sports/img1 (94).jpeg" alt="Maiden Interhouse Sports" loading="lazy" />
+                <div class="gal-overlay">
+                    <span class="gal-cat">Sports</span>
+                    <p class="gal-caption">Maiden Interhouse Sports</p>
+                    <button class="gal-zoom" aria-label="View full image"><i class="fa-solid fa-expand"></i></button>
+                </div>
+            </div>
+            <div class="gal-item" data-cat="sports">
+                <img src="sports/img1 (95).jpeg" alt="Maiden Interhouse Sports" loading="lazy" />
+                <div class="gal-overlay">
+                    <span class="gal-cat">Sports</span>
+                    <p class="gal-caption">Maiden Interhouse Sports</p>
+                    <button class="gal-zoom" aria-label="View full image"><i class="fa-solid fa-expand"></i></button>
+                </div>
+            </div>
+            <div class="gal-item gal-item--wide" data-cat="sports">
+                <img src="sports/img1 (96).jpeg" alt="Maiden Interhouse Sports" loading="lazy" />
+                <div class="gal-overlay">
+                    <span class="gal-cat">Sports</span>
+                    <p class="gal-caption">Maiden Interhouse Sports</p>
+                    <button class="gal-zoom" aria-label="View full image"><i class="fa-solid fa-expand"></i></button>
+                </div>
+            </div>
+            <div class="gal-item" data-cat="sports">
+                <img src="sports/img1 (97).jpeg" alt="Maiden Interhouse Sports" loading="lazy" />
+                <div class="gal-overlay">
+                    <span class="gal-cat">Sports</span>
+                    <p class="gal-caption">Maiden Interhouse Sports</p>
+                    <button class="gal-zoom" aria-label="View full image"><i class="fa-solid fa-expand"></i></button>
+                </div>
+            </div>
+
+            <!-- 2ND BI-ANNUAL INTERHOUSE SPORTS -->
+            <div class="gal-item gal-item--wide" data-cat="sports2">
+                <img src="https://images.unsplash.com/photo-1461896836934-ffe607ba8211?w=1200&q=80"
+                    alt="2nd Bi-Annual Interhouse Sports" loading="lazy" />
+                <div class="gal-overlay"><span class="gal-cat">Sports</span>
+                    <p class="gal-caption">2nd Bi-Annual Interhouse Sports</p><button class="gal-zoom"
+                        aria-label="View full image"><i class="fa-solid fa-expand"></i></button>
+                </div>
+            </div>
+            <div class="gal-item gal-item--tall" data-cat="sports2">
+                <img src="https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=800&q=80"
+                    alt="2nd Bi-Annual Interhouse Sports" loading="lazy" />
+                <div class="gal-overlay"><span class="gal-cat">Sports</span>
+                    <p class="gal-caption">2nd Bi-Annual Interhouse Sports</p><button class="gal-zoom"
+                        aria-label="View full image"><i class="fa-solid fa-expand"></i></button>
+                </div>
+            </div>
+            <div class="gal-item" data-cat="sports2">
+                <img src="https://images.unsplash.com/photo-1546519638-68e109498ffc?w=800&q=80"
+                    alt="2nd Bi-Annual Interhouse Sports" loading="lazy" />
+                <div class="gal-overlay"><span class="gal-cat">Sports</span>
+                    <p class="gal-caption">2nd Bi-Annual Interhouse Sports</p><button class="gal-zoom"
+                        aria-label="View full image"><i class="fa-solid fa-expand"></i></button>
+                </div>
+            </div>
+            <div class="gal-item" data-cat="sports2">
+                <img src="https://images.unsplash.com/photo-1526676037777-05a232554f77?w=800&q=80"
+                    alt="2nd Bi-Annual Interhouse Sports" loading="lazy" />
+                <div class="gal-overlay"><span class="gal-cat">Sports</span>
+                    <p class="gal-caption">2nd Bi-Annual Interhouse Sports</p><button class="gal-zoom"
+                        aria-label="View full image"><i class="fa-solid fa-expand"></i></button>
+                </div>
+            </div>
+            <div class="gal-item" data-cat="sports2">
+                <img src="https://images.unsplash.com/photo-1517649763962-0c623066013b?w=800&q=80"
+                    alt="2nd Bi-Annual Interhouse Sports" loading="lazy" />
+                <div class="gal-overlay"><span class="gal-cat">Sports</span>
+                    <p class="gal-caption">2nd Bi-Annual Interhouse Sports</p><button class="gal-zoom"
+                        aria-label="View full image"><i class="fa-solid fa-expand"></i></button>
+                </div>
+            </div>
+            <div class="gal-item gal-item--wide" data-cat="sports2">
+                <img src="https://images.unsplash.com/photo-1587280501635-68a0e82cd5ff?w=1200&q=80"
+                    alt="2nd Bi-Annual Interhouse Sports" loading="lazy" />
+                <div class="gal-overlay"><span class="gal-cat">Sports</span>
+                    <p class="gal-caption">2nd Bi-Annual Interhouse Sports</p><button class="gal-zoom"
+                        aria-label="View full image"><i class="fa-solid fa-expand"></i></button>
+                </div>
+            </div>
+            <div class="gal-item" data-cat="sports2">
+                <img src="https://images.unsplash.com/photo-1543351611-58f69d7c1781?w=800&q=80"
+                    alt="2nd Bi-Annual Interhouse Sports" loading="lazy" />
+                <div class="gal-overlay"><span class="gal-cat">Sports</span>
+                    <p class="gal-caption">2nd Bi-Annual Interhouse Sports</p><button class="gal-zoom"
+                        aria-label="View full image"><i class="fa-solid fa-expand"></i></button>
+                </div>
+            </div>
+            <div class="gal-item gal-item--tall" data-cat="sports2">
+                <img src="https://images.unsplash.com/photo-1552674605-db6ffd4facb5?w=800&q=80"
+                    alt="2nd Bi-Annual Interhouse Sports" loading="lazy" />
+                <div class="gal-overlay"><span class="gal-cat">Sports</span>
+                    <p class="gal-caption">2nd Bi-Annual Interhouse Sports</p><button class="gal-zoom"
+                        aria-label="View full image"><i class="fa-solid fa-expand"></i></button>
+                </div>
+            </div>
+            <div class="gal-item" data-cat="sports2">
+                <img src="https://images.unsplash.com/photo-1530549387789-4c1017266635?w=800&q=80"
+                    alt="2nd Bi-Annual Interhouse Sports" loading="lazy" />
+                <div class="gal-overlay"><span class="gal-cat">Sports</span>
+                    <p class="gal-caption">2nd Bi-Annual Interhouse Sports</p><button class="gal-zoom"
+                        aria-label="View full image"><i class="fa-solid fa-expand"></i></button>
+                </div>
+            </div>
+            <div class="gal-item" data-cat="sports2">
+                <img src="https://images.unsplash.com/photo-1579952363873-27f3bade9f55?w=800&q=80"
+                    alt="2nd Bi-Annual Interhouse Sports" loading="lazy" />
+                <div class="gal-overlay"><span class="gal-cat">Sports</span>
+                    <p class="gal-caption">2nd Bi-Annual Interhouse Sports</p><button class="gal-zoom"
+                        aria-label="View full image"><i class="fa-solid fa-expand"></i></button>
+                </div>
+            </div>
+            <div class="gal-item gal-item--wide" data-cat="sports2">
+                <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=1200&q=80"
+                    alt="2nd Bi-Annual Interhouse Sports" loading="lazy" />
+                <div class="gal-overlay"><span class="gal-cat">Sports</span>
+                    <p class="gal-caption">2nd Bi-Annual Interhouse Sports</p><button class="gal-zoom"
+                        aria-label="View full image"><i class="fa-solid fa-expand"></i></button>
+                </div>
+            </div>
+            <div class="gal-item" data-cat="sports2">
+                <img src="https://images.unsplash.com/photo-1560272564-c83b66b1ad12?w=800&q=80"
+                    alt="2nd Bi-Annual Interhouse Sports" loading="lazy" />
+                <div class="gal-overlay"><span class="gal-cat">Sports</span>
+                    <p class="gal-caption">2nd Bi-Annual Interhouse Sports</p><button class="gal-zoom"
+                        aria-label="View full image"><i class="fa-solid fa-expand"></i></button>
+                </div>
+            </div>
+            <div class="gal-item gal-item--tall" data-cat="sports2">
+                <img src="https://images.unsplash.com/photo-1541534741688-6078c6bfb5c5?w=800&q=80"
+                    alt="2nd Bi-Annual Interhouse Sports" loading="lazy" />
+                <div class="gal-overlay"><span class="gal-cat">Sports</span>
+                    <p class="gal-caption">2nd Bi-Annual Interhouse Sports</p><button class="gal-zoom"
+                        aria-label="View full image"><i class="fa-solid fa-expand"></i></button>
+                </div>
+            </div>
+            <div class="gal-item" data-cat="sports2">
+                <img src="https://images.unsplash.com/photo-1612872087720-bb876e2e67d1?w=800&q=80"
+                    alt="2nd Bi-Annual Interhouse Sports" loading="lazy" />
+                <div class="gal-overlay"><span class="gal-cat">Sports</span>
+                    <p class="gal-caption">2nd Bi-Annual Interhouse Sports</p><button class="gal-zoom"
+                        aria-label="View full image"><i class="fa-solid fa-expand"></i></button>
+                </div>
+            </div>
+            <div class="gal-item" data-cat="sports2">
+                <img src="https://images.unsplash.com/photo-1593341646782-e0b495cff86d?w=800&q=80"
+                    alt="2nd Bi-Annual Interhouse Sports" loading="lazy" />
+                <div class="gal-overlay"><span class="gal-cat">Sports</span>
+                    <p class="gal-caption">2nd Bi-Annual Interhouse Sports</p><button class="gal-zoom"
+                        aria-label="View full image"><i class="fa-solid fa-expand"></i></button>
+                </div>
+            </div>
+            <div class="gal-item gal-item--wide" data-cat="sports2">
+                <img src="https://images.unsplash.com/photo-1519766304817-4f37bda74a26?w=1200&q=80"
+                    alt="2nd Bi-Annual Interhouse Sports" loading="lazy" />
+                <div class="gal-overlay"><span class="gal-cat">Sports</span>
+                    <p class="gal-caption">2nd Bi-Annual Interhouse Sports</p><button class="gal-zoom"
+                        aria-label="View full image"><i class="fa-solid fa-expand"></i></button>
+                </div>
+            </div>
+            <div class="gal-item" data-cat="sports2">
+                <img src="https://images.unsplash.com/photo-1504021012854-d5b0e8a3a44e?w=800&q=80"
+                    alt="2nd Bi-Annual Interhouse Sports" loading="lazy" />
+                <div class="gal-overlay"><span class="gal-cat">Sports</span>
+                    <p class="gal-caption">2nd Bi-Annual Interhouse Sports</p><button class="gal-zoom"
+                        aria-label="View full image"><i class="fa-solid fa-expand"></i></button>
+                </div>
+            </div>
+            <div class="gal-item gal-item--tall" data-cat="sports2">
+                <img src="https://images.unsplash.com/photo-1567013127542-490d757e51fc?w=800&q=80"
+                    alt="2nd Bi-Annual Interhouse Sports" loading="lazy" />
+                <div class="gal-overlay"><span class="gal-cat">Sports</span>
+                    <p class="gal-caption">2nd Bi-Annual Interhouse Sports</p><button class="gal-zoom"
+                        aria-label="View full image"><i class="fa-solid fa-expand"></i></button>
+                </div>
+            </div>
+            <div class="gal-item" data-cat="sports2">
+                <img src="https://images.unsplash.com/photo-1556817411-31ae72fa3ea0?w=800&q=80"
+                    alt="2nd Bi-Annual Interhouse Sports" loading="lazy" />
+                <div class="gal-overlay"><span class="gal-cat">Sports</span>
+                    <p class="gal-caption">2nd Bi-Annual Interhouse Sports</p><button class="gal-zoom"
+                        aria-label="View full image"><i class="fa-solid fa-expand"></i></button>
+                </div>
+            </div>
+            <div class="gal-item" data-cat="sports2">
+                <img src="https://images.unsplash.com/photo-1599058917765-a780eda07a3e?w=800&q=80"
+                    alt="2nd Bi-Annual Interhouse Sports" loading="lazy" />
+                <div class="gal-overlay"><span class="gal-cat">Sports</span>
+                    <p class="gal-caption">2nd Bi-Annual Interhouse Sports</p><button class="gal-zoom"
+                        aria-label="View full image"><i class="fa-solid fa-expand"></i></button>
+                </div>
+            </div>
+            <div class="gal-item gal-item--wide" data-cat="sports2">
+                <img src="https://images.unsplash.com/photo-1535131749006-b7f58c99034b?w=1200&q=80"
+                    alt="2nd Bi-Annual Interhouse Sports" loading="lazy" />
+                <div class="gal-overlay"><span class="gal-cat">Sports</span>
+                    <p class="gal-caption">2nd Bi-Annual Interhouse Sports</p><button class="gal-zoom"
+                        aria-label="View full image"><i class="fa-solid fa-expand"></i></button>
+                </div>
+            </div>
+            <div class="gal-item" data-cat="sports2">
+                <img src="https://images.unsplash.com/photo-1590227632180-3c0e5b5e5e5e?w=800&q=80"
+                    alt="2nd Bi-Annual Interhouse Sports" loading="lazy" />
+                <div class="gal-overlay"><span class="gal-cat">Sports</span>
+                    <p class="gal-caption">2nd Bi-Annual Interhouse Sports</p><button class="gal-zoom"
+                        aria-label="View full image"><i class="fa-solid fa-expand"></i></button>
+                </div>
+            </div>
+            <div class="gal-item gal-item--tall" data-cat="sports2">
+                <img src="https://images.unsplash.com/photo-1605296867304-46d5465a13f1?w=800&q=80"
+                    alt="2nd Bi-Annual Interhouse Sports" loading="lazy" />
+                <div class="gal-overlay"><span class="gal-cat">Sports</span>
+                    <p class="gal-caption">2nd Bi-Annual Interhouse Sports</p><button class="gal-zoom"
+                        aria-label="View full image"><i class="fa-solid fa-expand"></i></button>
+                </div>
+            </div>
+            <div class="gal-item" data-cat="sports2">
+                <img src="https://images.unsplash.com/photo-1618355776464-8666794d2520?w=800&q=80"
+                    alt="2nd Bi-Annual Interhouse Sports" loading="lazy" />
+                <div class="gal-overlay"><span class="gal-cat">Sports</span>
+                    <p class="gal-caption">2nd Bi-Annual Interhouse Sports</p><button class="gal-zoom"
+                        aria-label="View full image"><i class="fa-solid fa-expand"></i></button>
+                </div>
+            </div>
+            <div class="gal-item" data-cat="sports2">
+                <img src="https://images.unsplash.com/photo-1560272564-c83b66b1ad12?w=800&q=80"
+                    alt="2nd Bi-Annual Interhouse Sports" loading="lazy" />
+                <div class="gal-overlay"><span class="gal-cat">Sports</span>
+                    <p class="gal-caption">2nd Bi-Annual Interhouse Sports</p><button class="gal-zoom"
+                        aria-label="View full image"><i class="fa-solid fa-expand"></i></button>
+                </div>
+            </div>
+            <div class="gal-item gal-item--wide" data-cat="sports2">
+                <img src="https://images.unsplash.com/photo-1551698618-1dfe5d97d256?w=1200&q=80"
+                    alt="2nd Bi-Annual Interhouse Sports" loading="lazy" />
+                <div class="gal-overlay"><span class="gal-cat">Sports</span>
+                    <p class="gal-caption">2nd Bi-Annual Interhouse Sports</p><button class="gal-zoom"
+                        aria-label="View full image"><i class="fa-solid fa-expand"></i></button>
+                </div>
+            </div>
+            <div class="gal-item" data-cat="sports2">
+                <img src="https://images.unsplash.com/photo-1544717305-2782549b5136?w=800&q=80"
+                    alt="2nd Bi-Annual Interhouse Sports" loading="lazy" />
+                <div class="gal-overlay"><span class="gal-cat">Sports</span>
+                    <p class="gal-caption">2nd Bi-Annual Interhouse Sports</p><button class="gal-zoom"
+                        aria-label="View full image"><i class="fa-solid fa-expand"></i></button>
+                </div>
+            </div>
+            <div class="gal-item" data-cat="sports2">
+                <img src="https://images.unsplash.com/photo-1521412644187-c49fa049e84d?w=800&q=80"
+                    alt="2nd Bi-Annual Interhouse Sports" loading="lazy" />
+                <div class="gal-overlay"><span class="gal-cat">Sports</span>
+                    <p class="gal-caption">2nd Bi-Annual Interhouse Sports</p><button class="gal-zoom"
+                        aria-label="View full image"><i class="fa-solid fa-expand"></i></button>
+                </div>
+            </div>
+            <div class="gal-item gal-item--tall" data-cat="sports2">
+                <img src="https://images.unsplash.com/photo-1574680096145-d05b474e2155?w=800&q=80"
+                    alt="2nd Bi-Annual Interhouse Sports" loading="lazy" />
+                <div class="gal-overlay"><span class="gal-cat">Sports</span>
+                    <p class="gal-caption">2nd Bi-Annual Interhouse Sports</p><button class="gal-zoom"
+                        aria-label="View full image"><i class="fa-solid fa-expand"></i></button>
+                </div>
+            </div>
+            <div class="gal-item" data-cat="sports2">
+                <img src="https://images.unsplash.com/photo-1508098682722-e99c43a406b2?w=800&q=80"
+                    alt="2nd Bi-Annual Interhouse Sports" loading="lazy" />
+                <div class="gal-overlay"><span class="gal-cat">Sports</span>
+                    <p class="gal-caption">2nd Bi-Annual Interhouse Sports</p><button class="gal-zoom"
+                        aria-label="View full image"><i class="fa-solid fa-expand"></i></button>
+                </div>
+            </div>
+
+            <!-- ARTS & CULTURE -->
+            <div class="gal-item gal-item--wide" data-cat="arts">
+                <img src="https://images.unsplash.com/photo-1514320291840-2e0a9bf2a9ae?w=1200&q=80" alt="School choir"
+                    loading="lazy" />
+                <div class="gal-overlay">
+                    <span class="gal-cat">Arts &amp; Culture</span>
+                    <p class="gal-caption">The Luminary Choir performing at assembly</p>
+                    <button class="gal-zoom" aria-label="View full image"><i class="fa-solid fa-expand"></i></button>
+                </div>
+            </div>
+
+            <div class="gal-item" data-cat="arts">
+                <img src="https://images.unsplash.com/photo-1460661419201-fd4cecdf8a8b?w=800&q=80" alt="Art class"
+                    loading="lazy" />
+                <div class="gal-overlay">
+                    <span class="gal-cat">Arts &amp; Culture</span>
+                    <p class="gal-caption">Creative expression in the art studio</p>
+                    <button class="gal-zoom" aria-label="View full image"><i class="fa-solid fa-expand"></i></button>
+                </div>
+            </div>
+
+            <div class="gal-item" data-cat="arts">
+                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=800&q=80"
+                    alt="Drama performance" loading="lazy" />
+                <div class="gal-overlay">
+                    <span class="gal-cat">Arts &amp; Culture</span>
+                    <p class="gal-caption">End-of-term drama production</p>
+                    <button class="gal-zoom" aria-label="View full image"><i class="fa-solid fa-expand"></i></button>
+                </div>
+            </div>
+
+            <div class="gal-item gal-item--tall" data-cat="arts">
+                <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=800&q=80" alt="Music class"
+                    loading="lazy" />
+                <div class="gal-overlay">
+                    <span class="gal-cat">Arts &amp; Culture</span>
+                    <p class="gal-caption">Instrumental music lessons</p>
+                    <button class="gal-zoom" aria-label="View full image"><i class="fa-solid fa-expand"></i></button>
+                </div>
+            </div>
+
+            <!-- EVENTS -->
+            <div class="gal-item" data-cat="events">
+                <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=800&q=80"
+                    alt="Graduation ceremony" loading="lazy" />
+                <div class="gal-overlay">
+                    <span class="gal-cat">Events</span>
+                    <p class="gal-caption">Graduation day � a proud milestone</p>
+                    <button class="gal-zoom" aria-label="View full image"><i class="fa-solid fa-expand"></i></button>
+                </div>
+            </div>
+
+            <div class="gal-item gal-item--wide" data-cat="events">
+                <img src="https://images.unsplash.com/photo-1511578314322-379afb476865?w=1200&q=80"
+                    alt="Prize giving day" loading="lazy" />
+                <div class="gal-overlay">
+                    <span class="gal-cat">Events</span>
+                    <p class="gal-caption">Annual prize-giving &amp; awards ceremony</p>
+                    <button class="gal-zoom" aria-label="View full image"><i class="fa-solid fa-expand"></i></button>
+                </div>
+            </div>
+
+            <div class="gal-item" data-cat="events">
+                <img src="https://images.unsplash.com/photo-1475721027785-f74eccf877e2?w=800&q=80" alt="Cultural day"
+                    loading="lazy" />
+                <div class="gal-overlay">
+                    <span class="gal-cat">Events</span>
+                    <p class="gal-caption">Cultural day celebrations</p>
+                    <button class="gal-zoom" aria-label="View full image"><i class="fa-solid fa-expand"></i></button>
+                </div>
+            </div>
+
+            <div class="gal-item" data-cat="events">
+                <img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?w=800&q=80" alt="Open day"
+                    loading="lazy" />
+                <div class="gal-overlay">
+                    <span class="gal-cat">Events</span>
+                    <p class="gal-caption">Open day � welcoming new families</p>
+                    <button class="gal-zoom" aria-label="View full image"><i class="fa-solid fa-expand"></i></button>
+                </div>
+            </div>
+
+            <!-- CAMPUS -->
+            <div class="gal-item gal-item--tall" data-cat="campus">
+                <img src="https://images.unsplash.com/photo-1562774053-701939374585?w=800&q=80" alt="School building"
+                    loading="lazy" />
+                <div class="gal-overlay">
+                    <span class="gal-cat">Campus</span>
+                    <p class="gal-caption">The main academic building</p>
+                    <button class="gal-zoom" aria-label="View full image"><i class="fa-solid fa-expand"></i></button>
+                </div>
+            </div>
+
+            <div class="gal-item" data-cat="campus">
+                <img src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?w=800&q=80" alt="Library"
+                    loading="lazy" />
+                <div class="gal-overlay">
+                    <span class="gal-cat">Campus</span>
+                    <p class="gal-caption">Our extensive school library</p>
+                    <button class="gal-zoom" aria-label="View full image"><i class="fa-solid fa-expand"></i></button>
+                </div>
+            </div>
+
+            <div class="gal-item" data-cat="campus">
+                <img src="https://images.unsplash.com/photo-1588072432836-e10032774350?w=800&q=80" alt="Cafeteria"
+                    loading="lazy" />
+                <div class="gal-overlay">
+                    <span class="gal-cat">Campus</span>
+                    <p class="gal-caption">The student dining hall</p>
+                    <button class="gal-zoom" aria-label="View full image"><i class="fa-solid fa-expand"></i></button>
+                </div>
+            </div>
+
+            <div class="gal-item gal-item--wide" data-cat="campus">
+                <img src="https://images.unsplash.com/photo-1498243691581-b145c3f54a5a?w=1200&q=80" alt="Campus grounds"
+                    loading="lazy" />
+                <div class="gal-overlay">
+                    <span class="gal-cat">Campus</span>
+                    <p class="gal-caption">Lush campus grounds and walkways</p>
+                    <button class="gal-zoom" aria-label="View full image"><i class="fa-solid fa-expand"></i></button>
+                </div>
+            </div>
+
+        </div><!-- /gal-grid -->
+
+        <!-- Empty state (shown when filter has no results) -->
+        <div class="gal-empty" id="galEmpty" style="display:none;">
+            <i class="fa-regular fa-image"></i>
+            <p>No photos in this category yet.</p>
+        </div>
+
+    </main>
+
+    <!-- ===== LIGHTBOX ===== -->
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer">
+        <button class="lb-close" id="lbClose" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
+        <button class="lb-prev" id="lbPrev" aria-label="Previous"><i class="fa-solid fa-chevron-left"></i></button>
+        <button class="lb-next" id="lbNext" aria-label="Next"><i class="fa-solid fa-chevron-right"></i></button>
+        <div class="lb-img-wrap">
+            <img src="" alt="" id="lbImg" />
+            <p class="lb-caption" id="lbCaption"></p>
+        </div>
+    </div>
+    <div class="lb-backdrop" id="lbBackdrop"></div>
+
+    <!-- ===== FOOTER STRIP ===== -->
+    <footer class="syl-footer">
+        <div class="container"
+            style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:16px;">
+            <span class="nav-logo" style="color:#fff;">
+                <span class="logo-icon">&#9670;</span>
+                <span class="logo-text">The Luminary Scholar Academy</span>
+            </span>
+            <a href="index.html" class="btn btn-gold"
+                style="font-family:'Cinzel',serif;font-size:0.7rem;letter-spacing:0.1em;">
+                Back to Home
+            </a>
+        </div>
+    </footer>
+
+    <script src="nav.js"></script>
+    <script src="gallery.js"></script>
+</body>
+
+</html>

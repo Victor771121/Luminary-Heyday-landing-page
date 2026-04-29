@@ -1,0 +1,439 @@
+/* =====================================================
+   SYLLABUS PAGE — syllabus.css
+===================================================== */
+
+/* ---- Page hero ---- */
+.syl-hero {
+    position: relative;
+    padding: 160px 24px 80px;
+    background: url('file_00000000d3ac61f49dc4a0fe8d5dac63\ \(1\).png') center/cover no-repeat;
+    text-align: center;
+}
+
+.syl-hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to bottom, rgba(13, 27, 62, 0.75), rgba(114, 47, 55, 0.55));
+}
+
+.syl-hero-content {
+    position: relative;
+    z-index: 1;
+    color: #fff;
+}
+
+.syl-hero-title {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: clamp(2.6rem, 6vw, 4.5rem);
+    font-weight: 700;
+    font-style: italic;
+    color: #fff;
+    line-height: 1.1;
+    margin-bottom: 16px;
+}
+
+.syl-hero-sub {
+    max-width: 600px;
+    margin: 0 auto;
+    color: rgba(255, 255, 255, 0.8);
+    font-size: 1.05rem;
+}
+
+/* ---- Tab bar ---- */
+.syl-tabs-wrap {
+    background: #0d1b3e;
+    position: sticky;
+    top: 68px;
+    z-index: 100;
+}
+
+.syl-tabs {
+    display: flex;
+    gap: 0;
+}
+
+.syl-tab {
+    font-family: 'Cinzel', serif;
+    font-size: 0.7rem;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    padding: 18px 32px;
+    background: none;
+    border: none;
+    color: rgba(255, 255, 255, 0.55);
+    cursor: pointer;
+    border-bottom: 3px solid transparent;
+    transition: color 0.2s, border-color 0.2s;
+}
+
+.syl-tab:hover {
+    color: #fff;
+}
+
+.syl-tab.active {
+    color: #c9a84c;
+    border-bottom-color: #c9a84c;
+}
+
+/* ---- Main content area ---- */
+.syl-main {
+    padding: 64px 24px 80px;
+}
+
+.syl-intro {
+    max-width: 720px;
+    color: #555;
+    font-size: 1.05rem;
+    margin-bottom: 48px;
+    line-height: 1.8;
+}
+
+/* ---- Panel show/hide ---- */
+.syl-panel {
+    display: none;
+}
+
+.syl-panel.active {
+    display: block;
+}
+
+/* ---- Group headings ---- */
+.syl-group-title {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 1.6rem;
+    font-weight: 700;
+    color: #0d1b3e;
+    margin: 48px 0 24px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #f0e8e9;
+}
+
+/* Track badge pills */
+.track-badge {
+    display: inline-block;
+    font-family: 'Cinzel', serif;
+    font-size: 0.7rem;
+    letter-spacing: 0.14em;
+    padding: 6px 18px;
+    border-radius: 20px;
+    color: #fff;
+}
+
+.track-badge.science {
+    background: #0d1b3e;
+}
+
+.track-badge.arts {
+    background: #722F37;
+}
+
+.track-badge.commercial {
+    background: #8a6a00;
+}
+
+/* ---- Subject card grid ---- */
+.syl-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 24px;
+}
+
+.syl-card {
+    background: #fff;
+    border: 1px solid #ede8e9;
+    border-radius: 8px;
+    padding: 24px;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.05);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.syl-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 28px rgba(0, 0, 0, 0.09);
+}
+
+.syl-card-head {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 16px;
+}
+
+.syl-card-head h3 {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: #0d1b3e;
+    line-height: 1.2;
+}
+
+/* Icon circle */
+.syl-icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: #fdf0f1;
+    color: #722F37;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.95rem;
+    flex-shrink: 0;
+}
+
+.syl-icon.science {
+    background: #e8edf8;
+    color: #0d1b3e;
+}
+
+.syl-icon.arts {
+    background: #fdf0f1;
+    color: #722F37;
+}
+
+.syl-icon.commercial {
+    background: #fef8e7;
+    color: #c9a84c;
+}
+
+.syl-card ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.syl-card ul li {
+    font-size: 0.92rem;
+    color: #555;
+    padding: 5px 0;
+    border-bottom: 1px solid #f5f0f1;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.syl-card ul li:last-child {
+    border-bottom: none;
+}
+
+/* Bullet dot */
+.syl-card ul li::before {
+    content: '';
+    width: 5px;
+    height: 5px;
+    border-radius: 50%;
+    background: #c9a84c;
+    flex-shrink: 0;
+}
+
+/* ---- WAEC/NECO note banner ---- */
+.syl-note {
+    background: #fdf6f7;
+    border-top: 3px solid #722F37;
+    padding: 32px 24px;
+}
+
+.syl-note-inner {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    max-width: 800px;
+}
+
+.syl-note-inner i {
+    color: #722F37;
+    font-size: 1.3rem;
+    margin-top: 2px;
+    flex-shrink: 0;
+}
+
+.syl-note-inner p {
+    color: #444;
+    font-size: 0.95rem;
+    line-height: 1.7;
+}
+
+.syl-note-inner strong {
+    color: #0d1b3e;
+}
+
+/* ---- Footer strip ---- */
+.syl-footer {
+    background: #060e20;
+    padding: 28px 24px;
+}
+
+.syl-footer .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.syl-footer .nav-logo {
+    color: #fff;
+}
+
+/* ---- Responsive ---- */
+
+/* Touch: always show overlay */
+@media (hover: none) {
+    .gal-overlay {
+        opacity: 1;
+    }
+}
+
+/* Tablet */
+@media (max-width: 768px) {
+    .syl-main {
+        padding: 40px 16px 60px;
+    }
+
+    .syl-grid {
+        grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+        gap: 16px;
+    }
+
+    .syl-intro {
+        font-size: 0.95rem;
+        margin-bottom: 32px;
+    }
+
+    .syl-group-title {
+        font-size: 1.3rem;
+        margin: 36px 0 18px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 640px) {
+
+    /* Hero */
+    .syl-hero {
+        padding: 110px 16px 48px;
+    }
+
+    .syl-hero-title {
+        font-size: clamp(2rem, 9vw, 2.8rem);
+    }
+
+    .syl-hero-sub {
+        font-size: 0.9rem;
+    }
+
+    /* Tabs — horizontal scroll, don't stack */
+    .syl-tabs-wrap {
+        top: 68px;
+    }
+
+    .syl-tabs {
+        flex-direction: row;
+        overflow-x: auto;
+        scrollbar-width: none;
+        -webkit-overflow-scrolling: touch;
+    }
+
+    .syl-tabs::-webkit-scrollbar {
+        display: none;
+    }
+
+    .syl-tab {
+        padding: 14px 18px;
+        font-size: 0.62rem;
+        white-space: nowrap;
+        flex-shrink: 0;
+    }
+
+    /* Cards single column */
+    .syl-grid {
+        grid-template-columns: 1fr;
+    }
+
+    /* Dual cols stack */
+    .syl-dual-cols {
+        grid-template-columns: 1fr;
+    }
+
+    /* Card padding */
+    .syl-card {
+        padding: 18px 16px;
+    }
+
+    /* Main */
+    .syl-main {
+        padding: 28px 16px 48px;
+    }
+
+    /* Footer */
+    .syl-footer .container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    /* Note banner */
+    .syl-note-inner {
+        flex-direction: column;
+        gap: 10px;
+    }
+}
+
+/* ---- Combined curriculum card ---- */
+.syl-card--featured {
+    border: 2px solid #c9a84c;
+    background: #fffdf5;
+}
+
+/* Badge pill under the heading */
+.curriculum-badge {
+    display: inline-block;
+    font-family: 'Cinzel', serif;
+    font-size: 0.6rem;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    background: linear-gradient(135deg, #0d1b3e, #722F37);
+    color: #fff;
+    padding: 3px 10px;
+    border-radius: 20px;
+    margin-top: 4px;
+}
+
+/* Short description note inside card */
+.syl-card-note {
+    font-size: 0.88rem;
+    color: #555;
+    line-height: 1.65;
+    margin-bottom: 16px;
+    padding-bottom: 14px;
+    border-bottom: 1px dashed #e0d5b0;
+}
+
+.syl-card-note strong {
+    color: #0d1b3e;
+}
+
+/* Two-column topic layout inside card */
+.syl-dual-cols {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+}
+
+/* Sub-label (flag + curriculum name) */
+.syl-sub-label {
+    font-family: 'Cinzel', serif;
+    font-size: 0.62rem;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: #722F37;
+    margin-bottom: 8px;
+}
+
+@media (max-width: 500px) {
+    .syl-dual-cols {
+        grid-template-columns: 1fr;
+    }
+}

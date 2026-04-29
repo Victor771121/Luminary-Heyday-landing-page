@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Luminary Heyday School</title>
+    <link rel="stylesheet" href="style.css" />
+    <!-- Google Fonts — Royal pairing -->
+    <!-- Cinzel: classical Roman caps for labels -->
+    <!-- Cormorant Garamond: regal high-contrast serif for headings -->
+    <!-- EB Garamond: refined old-style serif for body text -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&display=swap"
+        rel="stylesheet" />
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+
+<body>
+
+    <!-- ===================== NAVBAR ===================== -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="logo-icon">&#9670;</span>
+                <span class="logo-text">Luminary Heyday School</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#faculty">Faculty</a></li>
+                <li><a href="#academics">Academics</a></li>
+                <li><a href="syllabus.html">Syllabus</a></li>
+                <li><a href="#experience">Campus</a></li>
+                <li><a href="#enroll">Admissions</a></li>
+            </ul>
+            <a href="#enroll" class="btn btn-primary nav-cta">Apply Now</a>
+            <!-- Mobile hamburger -->
+            <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- ===================== HERO ===================== -->
+    <section class="hero" id="home">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <p class="hero-eyebrow">Welcome to Luminary Heyday School</p>
+            <h1 class="hero-title">Shaping Tomorrow's<br />Leaders Today</h1>
+            <div class="hero-buttons">
+                <a href="#enroll" class="btn btn-gold">Enroll Now</a>
+                <a href="#about" class="btn btn-outline-white">Learn More</a>
+            </div>
+        </div>
+        <!-- Scroll indicator -->
+        <div class="hero-scroll">
+            <i class="fa-solid fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- ===================== ABOUT / CULTIVATING ===================== -->
+    <section class="about" id="about">
+        <div class="container about-grid">
+
+            <!-- Left: image with badge -->
+            <div class="about-image-wrap">
+                <img src="school building.jpeg" alt="Students studying together" class="about-img" />
+                <div class="about-badge">
+                    <span class="badge-percent">100%</span>
+                    <span class="badge-label">College Placement</span>
+                </div>
+            </div>
+
+            <!-- Right: text + stats -->
+            <div class="about-content">
+                <p class="section-eyebrow">About Us</p>
+                <h2 class="section-title">Cultivating Intellect &amp; Integrity</h2>
+                <p class="about-text">
+                    At Luminary, we believe education is more than academics.
+                    We nurture curious minds, build strong character, and prepare students to
+                    lead with confidence and compassion in an ever-changing world.
+                </p>
+
+                <!-- Stats row -->
+                <div class="stats-row">
+                    <div class="stat">
+                        <span class="stat-number">2017</span>
+                        <span class="stat-label">Est. Year</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">500+</span>
+                        <span class="stat-label">Alumni</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">98%</span>
+                        <span class="stat-label">Satisfaction</span>
+                    </div>
+                </div>
+
+                <a href="#enroll" class="btn btn-dark">Know More</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== FACULTY ===================== -->
+    <section class="faculty" id="faculty">
+        <div class="container">
+            <p class="section-eyebrow center">Our Team</p>
+            <h2 class="section-title center">Meet Our Faculty</h2>
+
+            <div class="faculty-grid">
+
+                <!-- Faculty Card 1 -->
+                <div class="faculty-card">
+                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=200&q=80"
+                        alt="Dr. Albert Walker" class="faculty-photo" />
+                    <h3 class="faculty-name">Mr Chidi Nwankuba</h3>
+                    <p class="faculty-role">Head of Sciences</p>
+                    <p class="faculty-bio">
+                        7+ years in Pysics and Chemistry.
+                    </p>
+                    <div class="faculty-socials">
+                        <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+
+                <!-- Faculty Card 2 -->
+                <div class="faculty-card">
+                    <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=200&q=80"
+                        alt="Prof. Kira Moretti" class="faculty-photo" />
+                    <h3 class="faculty-name">Mrs Udoh </h3>
+                    <p class="faculty-role">head of Junior Secondary school</p>
+                    <p class="faculty-bio">
+                        First class in Bussiness.
+                    </p>
+                    <div class="faculty-socials">
+                        <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+
+                <!-- Faculty Card 3 -->
+                <div class="faculty-card">
+                    <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?w=200&q=80"
+                        alt="Dr. Joshua Thomas" class="faculty-photo" />
+                    <h3 class="faculty-name">Mrs Nosa Linda</h3>
+                    <p class="faculty-role">Director of the school </p>
+                    <p class="faculty-bio">
+                        Founder of the school .
+                    </p>
+                    <div class="faculty-socials">
+                        <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== ACADEMIC EXCELLENCE ===================== -->
+    <section class="academics" id="academics">
+        <div class="container">
+            <p class="section-eyebrow">Our Programs</p>
+            <h2 class="section-title">Academic Excellence</h2>
+            <p class="academics-sub">
+                Our rigorous curriculum is designed to challenge students and unlock their
+                full potential across every discipline.
+            </p>
+            <a href="syllabus.html" class="btn btn-dark"
+                style="margin-bottom:40px; display:inline-flex; align-items:center; gap:8px; font-family:'Cinzel',serif; font-size:0.7rem; letter-spacing:0.1em;">
+                <i class="fa-solid fa-book-open"></i> View Full Syllabus
+            </a>
+
+            <div class="academics-grid">
+
+                <!-- Column 1 -->
+                <div class="academic-item">
+                    <div class="academic-icon blue">
+                        <i class="fa-solid fa-flask"></i>
+                    </div>
+                    <h3>Science &amp; Innovation</h3>
+                    <p>Biology, Chemistry, Physics.</p>
+                    <a href="#" class="learn-link">Learn More <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+
+                <!-- Column 2 -->
+                <div class="academic-item">
+                    <div class="academic-icon gold">
+                        <i class="fa-solid fa-palette"></i>
+                    </div>
+                    <h3>Humanities &amp; Arts</h3>
+                    <p>Rich programs in literature, music, and visual arts to broaden perspective.</p>
+                    <a href="#" class="learn-link">Learn More <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+
+                <!-- Column 3 -->
+                <div class="academic-icon-wrap">
+                    <div class="academic-item">
+                        <div class="academic-icon green">
+                            <i class="fa-solid fa-seedling"></i>
+                        </div>
+                        <h3>Global Leadership</h3>
+                        <p>Exchange programs, debate, and leadership tracks that build tomorrow's changemakers.</p>
+                        <a href="#" class="learn-link">Learn More <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== EXPERIENCE / GALLERY ===================== -->
+    <section class="experience" id="experience">
+        <div class="container">
+            <p class="section-eyebrow">Campus Life</p>
+            <h2 class="section-title">Experience Luminary</h2>
+            <a href="gallery.html" class="btn btn-dark gallery-btn">View Our Campus</a>
+        </div>
+
+        <!-- Masonry-style photo grid -->
+        <div class="gallery-grid">
+            <div class="gallery-item tall">
+                <img src="https://images.unsplash.com/photo-1546519638-68e109498ffc?w=600&q=80" alt="Basketball team" />
+                <div class="gallery-overlay"><span>Athletics</span></div>
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?w=600&q=80"
+                    alt="Library books" />
+                <div class="gallery-overlay"><span>Library</span></div>
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1427504494785-3a9ca7044f45?w=600&q=80"
+                    alt="Students in class" />
+                <div class="gallery-overlay"><span>Classrooms</span></div>
+            </div>
+            <div class="gallery-item tall">
+                <img src="https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=600&q=80" alt="Sports field" />
+                <div class="gallery-overlay"><span>Sports</span></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== ENROLLMENT FORM ===================== -->
+    <section class="enroll" id="enroll">
+        <div class="container enroll-inner">
+            <p class="section-eyebrow light">Start Your Journey</p>
+            <h2 class="section-title light">Begin Your Journey</h2>
+            <p class="enroll-sub">
+                Take the first step toward an extraordinary education. Our admissions team
+                is ready to guide you every step of the way.
+            </p>
+
+            <form class="enroll-form" id="enrollForm" action="https://formspree.io/f/xjgjlryz" method="POST" novalidate>
+                <div class="form-row">
+                    <input type="text" name="first_name" placeholder="First Name" required aria-label="First Name" />
+                    <input type="text" name="last_name" placeholder="Last Name" required aria-label="Last Name" />
+                </div>
+                <div class="form-row">
+                    <input type="email" name="email" placeholder="Email Address" required aria-label="Email Address" />
+                    <input type="tel" name="phone" placeholder="Phone Number" aria-label="Phone Number" />
+                </div>
+                <div class="form-row">
+                    <select name="grade_level" aria-label="Grade Level">
+                        <option value="" disabled selected>Select Grade Level</option>
+                        <optgroup label="Early Years">
+                            <option>Daycare (0–2 years)</option>
+                            <option>Nursery 1</option>
+                            <option>Nursery 2</option>
+                        </optgroup>
+                        <optgroup label="Primary School">
+                            <option>Primary 1</option>
+                            <option>Primary 2</option>
+                            <option>Primary 3</option>
+                            <option>Primary 4</option>
+                            <option>Primary 5</option>
+                            <option>Primary 6</option>
+                        </optgroup>
+                        <optgroup label="Junior Secondary School">
+                            <option>JSS 1</option>
+                            <option>JSS 2</option>
+                            <option>JSS 3</option>
+                        </optgroup>
+                        <optgroup label="Senior Secondary School">
+                            <option>SSS 1</option>
+                            <option>SSS 2</option>
+                            <option>SSS 3</option>
+                        </optgroup>
+                    </select>
+                </div>
+                <button type="submit" class="btn btn-gold btn-full">Submit Application</button>
+
+                <!-- WhatsApp link — href is built dynamically from form fields via JS -->
+                <a href="https://wa.me/2348024611722" target="_blank" rel="noopener noreferrer" class="whatsapp-link"
+                    id="whatsappLink" aria-label="Chat with us on WhatsApp">
+                    <i class="fa-brands fa-whatsapp"></i>
+                    Chat with us on WhatsApp
+                </a>
+            </form>
+        </div>
+    </section>
+
+    <!-- ===================== FOOTER ===================== -->
+    <footer class="footer">
+        <div class="container footer-grid">
+
+            <!-- Brand column -->
+            <div class="footer-brand">
+                <div class="nav-logo footer-logo">
+                    <span class="logo-icon">&#9670;</span>
+                    <span class="logo-text">Luminary Heyday School</span>
+                </div>
+                <p class="footer-tagline">
+                    Shaping tomorrow's leaders through excellence, integrity, and innovation since 1965.
+                </p>
+                <div class="footer-socials">
+                    <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                    <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                </div>
+            </div>
+
+            <!-- Quick links -->
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#faculty">Faculty</a></li>
+                    <li><a href="#academics">Academics</a></li>
+                    <li><a href="#experience">Campus Life</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="#enroll">Admissions</a></li>
+                </ul>
+            </div>
+
+            <!-- Programs -->
+            <div class="footer-col">
+                <h4>Programs</h4>
+                <ul>
+                    <li><a href="#">Science &amp; STEM</a></li>
+                    <li><a href="#">Humanities &amp; Arts</a></li>
+                    <li><a href="#">Athletics</a></li>
+                    <li><a href="#">Global Leadership</a></li>
+                    <li><a href="#">Summer Programs</a></li>
+                </ul>
+            </div>
+
+            <!-- Contact -->
+            <div class="footer-col">
+                <h4>Contact</h4>
+                <ul>
+                    <li><i class="fa-solid fa-location-dot"></i> 123 Academy Drive, Luminary, CA</li>
+                    <li><i class="fa-solid fa-phone"></i> (555) 123-4567</li>
+                    <li><i class="fa-solid fa-envelope"></i> info@Luminaryscholar.edu</li>
+                </ul>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 Luminary Heyday School. All rights reserved.</p>
+            <div class="footer-bottom-links">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Use</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

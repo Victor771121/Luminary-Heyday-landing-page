@@ -1,0 +1,1056 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luminary Heyday - Excellence through honest industry</title>
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+    <link rel="manifest" href="/site.webmanifest">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Montserrat', Arial, sans-serif;
+            line-height: 1.7;
+            color: #222;
+            background: #f6f8fa;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        h1,
+        h2,
+        h3 {
+            font-family: 'Montserrat', Arial, sans-serif;
+            font-weight: 700;
+        }
+
+        /* Header */
+        header {
+            background: #722F37;
+            color: white;
+            padding: 0.7rem 0;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+            transition: background 0.3s;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.7rem;
+            font-weight: bold;
+            display: flex;
+            align-items: center;
+            gap: 0.7rem;
+        }
+
+        .lhslogo {
+            width: 48px;
+            height: 48px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 2px solid #fff;
+            background: #fff;
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 2.2rem;
+            transition: 0.3s;
+        }
+
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            font-size: 1.1rem;
+            padding: 8px 18px;
+            border-radius: 24px;
+            transition: background 0.3s, color 0.3s, font-size 0.3s;
+            position: relative;
+        }
+
+        .nav-links a:hover,
+        .nav-links a:focus {
+            background: #fff;
+            color: #722F37;
+            font-size: 1.18rem;
+        }
+
+        .mobile-menu {
+            display: none;
+            flex-direction: column;
+            cursor: pointer;
+            gap: 4px;
+        }
+
+        .mobile-menu-toggle {
+            display: none;
+        }
+
+        .mobile-menu-overlay {
+            display: none;
+        }
+
+        .mobile-menu span {
+            width: 28px;
+            height: 3px;
+            background: white;
+            border-radius: 2px;
+            transition: 0.3s;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: #222 url('logo3.png') center/cover no-repeat;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+            padding-top: 80px;
+            position: relative;
+            overflow: hidden;
+            box-shadow: inset 0 0 0 1000px rgba(0, 0, 0, 0.4);
+            margin-bottom: 40px;
+        }
+
+        .hero-content {
+            animation: fadeInUp 1.2s cubic-bezier(.4, 0, .2, 1);
+            background: rgba(0, 0, 0, 0.18);
+            padding: 3.5rem 3rem;
+            border-radius: 18px;
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.10);
+            max-width: 600px;
+            margin-left: 3 auto;
+            backdrop-filter: blur(8px);
+            text-align: center;
+            border: 1px solid rgba(255, 255, 255, 0.18);
+
+        }
+
+        .hero-content h1 {
+            font-size: 2.8rem;
+            margin-bottom: 1.2rem;
+            letter-spacing: 1px;
+        }
+
+        .hero-content p {
+            font-size: 1.25rem;
+            margin-bottom: 2.2rem;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #3498db;
+            color: white;
+            padding: 14px 36px;
+            text-decoration: none;
+            border-radius: 30px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            box-shadow: 0 2px 12px rgba(52, 152, 219, 0.08);
+            border: none;
+            cursor: pointer;
+            transition: background 0.3s, transform 0.2s;
+        }
+
+        .btn:hover,
+        .btn:focus {
+            background: #722F37;
+            color: #fff;
+            transform: translateY(-2px) scale(1.04);
+        }
+
+        /* Sections */
+        section {
+            padding: 90px 0 60px 0;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2.3rem;
+            margin-bottom: 2.5rem;
+            color: #722F37;
+            letter-spacing: 1px;
+        }
+
+        /* About Section */
+        .about {
+            background: #fff;
+        }
+
+        .about-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            align-items: center;
+        }
+
+        .about-text h3 {
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+            color: #2c3e50;
+        }
+
+        .about-text p {
+            margin-bottom: 1rem;
+            font-size: 1.08rem;
+        }
+
+        .about-text ul {
+            margin-top: 1rem;
+            padding-left: 1.2rem;
+        }
+
+        .about-text li {
+            margin-bottom: 0.5rem;
+            font-size: 1.05rem;
+        }
+
+        .about-image {
+            text-align: center;
+        }
+
+        .about-image img {
+            max-width: 100%;
+            border-radius: 16px;
+            box-shadow: 0 8px 32px rgba(52, 152, 219, 0.08);
+            transition: transform 0.4s;
+        }
+
+        .about-image img:hover {
+            transform: scale(1.04) rotate(-2deg);
+        }
+
+        /* Programs Section */
+        .programs-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+            gap: 2rem;
+        }
+
+        .program-card {
+            background: white;
+            padding: 2rem 1.5rem;
+            border-radius: 14px;
+            box-shadow: 0 4px 18px rgba(44, 62, 80, 0.08);
+            text-align: center;
+            transition: transform 0.3s, box-shadow 0.3s;
+            cursor: pointer;
+        }
+
+        .program-card:hover {
+            transform: translateY(-7px) scale(1.03);
+            box-shadow: 0 8px 32px rgba(52, 152, 219, 0.13);
+        }
+
+        .program-card img {
+            width: 80px;
+            height: 80px;
+            margin-bottom: 1rem;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 2px solid #722F37;
+            background: #f8f9fa;
+        }
+
+        .program-card h3 {
+            font-size: 1.25rem;
+            margin-bottom: 1rem;
+            color: #2c3e50;
+        }
+
+        /* News Section */
+        .news {
+            background: #f8f9fa;
+        }
+
+        .news-slider {
+            position: relative;
+            overflow: hidden;
+            border-radius: 12px;
+            min-height: 320px;
+        }
+
+        .news-slide {
+            display: none;
+            background: white;
+            padding: 2rem 1.5rem;
+            text-align: center;
+            border-radius: 12px;
+            box-shadow: 0 4px 18px rgba(44, 62, 80, 0.08);
+            position: absolute;
+            width: 100%;
+            left: 0;
+            top: 0;
+            opacity: 0;
+            transition: opacity 0.6s;
+        }
+
+        .news-slide.active {
+            display: block;
+            opacity: 1;
+            position: relative;
+        }
+
+        .news-slide img {
+            width: 100%;
+            max-width: 400px;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 10px;
+            margin-bottom: 1rem;
+        }
+
+        .slider-controls {
+            text-align: center;
+            margin-top: 1.5rem;
+        }
+
+        .slider-btn {
+            background: #3498db;
+            color: white;
+            border: none;
+            padding: 10px 24px;
+            margin: 0 8px;
+            border-radius: 24px;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: background 0.3s, transform 0.2s;
+        }
+
+        .slider-btn:hover,
+        .slider-btn:focus {
+            background: #722F37;
+            transform: scale(1.07);
+        }
+
+        /* Faculty Section */
+        .faculty-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+        }
+
+        .faculty-card {
+            background: white;
+            padding: 2rem 1.5rem;
+            border-radius: 14px;
+            box-shadow: 0 4px 18px rgba(44, 62, 80, 0.08);
+            text-align: center;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .faculty-card:hover {
+            transform: translateY(-7px) scale(1.03);
+            box-shadow: 0 8px 32px rgba(52, 152, 219, 0.13);
+        }
+
+        .faculty-card img {
+            width: 110px;
+            height: 110px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-bottom: 1rem;
+            border: 2px solid #722F37;
+            background: #f8f9fa;
+        }
+
+        /* Contact Section */
+        .contact {
+            background: #fff;
+            color: #222;
+        }
+
+        .contact-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+        }
+
+        .contact-form {
+            background: #f6f8fa;
+            padding: 2rem 1.5rem;
+            border-radius: 14px;
+            box-shadow: 0 4px 18px rgba(44, 62, 80, 0.08);
+        }
+
+        .form-group {
+            margin-bottom: 1.2rem;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 600;
+        }
+
+        .form-group input,
+        .form-group textarea {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #e5e7eb;
+            border-radius: 7px;
+            background: #fff;
+            font-size: 1rem;
+            margin-bottom: 0.2rem;
+            color: #222;
+            transition: box-shadow 0.2s, border-color 0.2s;
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: #3498db;
+            box-shadow: 0 0 0 2px #3498db22;
+        }
+
+        .contact-info h3 {
+            margin-bottom: 1rem;
+            font-size: 1.2rem;
+            color: #722F37;
+        }
+
+        .contact-info p {
+            margin-bottom: 0.5rem;
+            font-size: 1.05rem;
+        }
+
+        /* Footer */
+        footer {
+            background: #1a252f;
+            color: white;
+            text-align: center;
+            padding: 2rem 0;
+            font-size: 1rem;
+        }
+
+        /* Animations */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Responsive Design */
+        @media (max-width: 900px) {
+
+            .about-content,
+            .contact-content {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+
+            .hero-content {
+                padding: 2rem 1rem;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+                position: absolute;
+                top: 100%;
+                left: 0;
+                width: 100%;
+                background: #722F37;
+                flex-direction: column;
+                padding: 1rem 0;
+                gap: 1.2rem;
+                box-shadow: 0 4px 18px rgba(44, 62, 80, 0.12);
+            }
+
+            .nav-links.active {
+                display: flex;
+            }
+
+            .mobile-menu {
+                display: flex;
+            }
+
+            .mobile-menu-toggle {
+                display: flex;
+                flex-direction: column;
+                position: fixed;
+                top: 20px;
+                left: 20px;
+                z-index: 1001;
+                background: #722F37;
+                border: none;
+                padding: 10px;
+                border-radius: 6px;
+                cursor: pointer;
+                gap: 4px;
+                box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+            }
+
+            .mobile-menu-toggle span {
+                width: 24px;
+                height: 3px;
+                background: white;
+                border-radius: 2px;
+                transition: 0.3s;
+            }
+
+            .mobile-menu-toggle.active span:nth-child(1) {
+                transform: rotate(45deg) translate(6px, 6px);
+            }
+
+            .mobile-menu-toggle.active span:nth-child(2) {
+                opacity: 0;
+            }
+
+            .mobile-menu-toggle.active span:nth-child(3) {
+                transform: rotate(-45deg) translate(6px, -6px);
+            }
+
+            .mobile-menu-overlay {
+                display: none;
+                position: fixed;
+                top: 0;
+                left: 0;
+                width: 100%;
+                height: 100%;
+                background: rgba(0, 0, 0, 0.5);
+                z-index: 999;
+            }
+
+            .mobile-menu-overlay.active {
+                display: block;
+            }
+
+            .hero-content h1 {
+                font-size: 2rem;
+            }
+
+            .section-title {
+                font-size: 1.5rem;
+            }
+        }
+
+        @media (max-width: 600px) {
+            .container {
+                padding: 0 8px;
+            }
+
+            .hero-content {
+                padding: 1.2rem 0.5rem;
+            }
+        }
+
+        #myBtn {
+            display: none;
+            position: fixed;
+            bottom: 24px;
+            right: 24px;
+            z-index: 99;
+            font-size: 18px;
+            border: none;
+            outline: none;
+            background: #3498db;
+            color: white;
+            cursor: pointer;
+            padding: 14px 20px;
+            border-radius: 50px;
+            box-shadow: 0 4px 18px rgba(44, 62, 80, 0.13);
+            transition: background 0.3s, transform 0.2s;
+        }
+
+        #myBtn:hover {
+            background: #722F37;
+            transform: scale(1.07);
+        }
+
+        /* Add vertical sidebar styles */
+        .vertical-sidebar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 240px;
+            height: 100vh;
+            background: #722F37;
+            color: #fff;
+            display: flex;
+            flex-direction: column;
+            align-items: stretch;
+            z-index: 1001;
+            box-shadow: 2px 0 18px rgba(44, 62, 80, 0.08);
+            transition: transform 0.3s cubic-bezier(.4, 0, .2, 1);
+        }
+
+        .vertical-sidebar .sidebar-logo {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.7rem;
+            font-size: 1.6rem;
+            font-weight: bold;
+            padding: 2rem 0 1rem 0;
+        }
+
+        .vertical-sidebar .sidebar-logo img {
+            width: 44px;
+            height: 44px;
+            border-radius: 50%;
+            background: #fff;
+        }
+
+        .vertical-sidebar .sidebar-tagline {
+            text-align: center;
+            color: #e0e0e0;
+            font-size: 1rem;
+            margin-bottom: 2rem;
+        }
+
+        .vertical-sidebar .sidebar-nav {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+            padding: 0 0.5rem;
+        }
+
+        .vertical-sidebar .sidebar-nav a {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            color: #fff;
+            text-decoration: none;
+            padding: 1rem 1.5rem;
+            border-radius: 0 24px 24px 0;
+            font-size: 1.08rem;
+            border-left: 3px solid transparent;
+            transition: all 0.3s;
+        }
+
+        .vertical-sidebar .sidebar-nav a:hover,
+        .vertical-sidebar .sidebar-nav a.active {
+            background: #fff;
+            color: #722F37;
+            border-left: 3px solid #fff;
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+
+        .vertical-sidebar .sidebar-nav .icon {
+            font-size: 1.2rem;
+            width: 20px;
+            text-align: center;
+        }
+
+        @media (max-width: 900px) {
+            .vertical-sidebar {
+                width: 180px;
+            }
+
+            .main-content,
+            .container {
+                margin-left: 180px !important;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .vertical-sidebar {
+                transform: translateX(-100%);
+                width: 220px;
+            }
+
+            .vertical-sidebar.mobile-visible {
+                transform: translateX(0);
+            }
+
+            .main-content,
+            .container {
+                margin-left: 0 !important;
+                padding-top: 80px;
+            }
+        }
+
+        @media (max-width: 600px) {
+            .vertical-sidebar {
+                width: 100vw;
+            }
+        }
+
+        .main-content,
+        .container {
+            margin-left: 240px;
+            transition: margin-left 0.3s cubic-bezier(.4, 0, .2, 1);
+        }
+
+        /* Hide old header nav */
+        header,
+        nav.container {
+            display: none !important;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Mobile Menu Toggle Button -->
+    <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Toggle navigation menu">
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-menu-overlay" id="mobileMenuOverlay"></div>
+
+    <!-- Vertical Sidebar Navigation -->
+    <nav class="vertical-sidebar" id="verticalSidebar">
+        <div class="sidebar-logo">
+            <img src="logo3.png" alt="Luminary Logo"> Luminary
+        </div>
+        <div class="sidebar-tagline">Excellence through honest industry</div>
+        <div class="sidebar-nav">
+            <a href="lhs2.html" class="active"><span class="icon">🏠</span> Home</a>
+            <a href="about.html"><span class="icon">ℹ️</span> About</a>
+            <a href="#programs"><span class="icon">📚</span> Programs</a>
+            <a href="#news"><span class="icon">📰</span> News</a>
+            <a href="#faculty"><span class="icon">👩‍🏫</span> Faculty</a>
+            <a href="contact.html"><span class="icon">📞</span> Contact</a>
+            <a href="gallery.html"><span class="icon">📸</span> Gallery</a>
+        </div>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Welcome to Luminary</h1>
+            <p>Nurturing minds, building futures, creating tomorrow's leaders</p>
+            <a href="#about" class="btn">Learn More</a>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About Our School</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Excellence in Education Since 2017</h3>
+                    <p>At Luminary Heyday, we believe every student has the potential to achieve greatness. Our
+                        dedicated faculty and innovative programs create an environment where students can thrive
+                        academically, socially, and personally.</p>
+                    <p>With state-of-the-art facilities, small class sizes, and a commitment to individual attention, we
+                        prepare our students for success for higher education and beyond.</p>
+                    <ul>
+                        <li>✓ Experienced and qualified teachers</li>
+                        <li>✓ Modern facilities and technology</li>
+                        <li>✓ Comprehensive extracurricular programs</li>
+                        <li>✓ Strong college preparation</li>
+                    </ul>
+                </div>
+                <div class="about-image">
+                    <img src="mon.jpeg" alt="Students learning">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="programs" class="programs">
+        <div class="container">
+            <h2 class="section-title">Our Programs</h2>
+            <div class="programs-grid">
+                <div class="program-card">
+                    <img src="rab.jpg" alt="Science">
+                    <h3>Science & Technology</h3>
+                    <p>Advanced STEM programs with hands-on laboratory experiences and cutting-edge technology
+                        integration.</p>
+                </div>
+                <div class="program-card">
+                    <img src="art.jpeg" alt="Arts">
+                    <h3>Arts & Humanities</h3>
+                    <p>Creative expression through visual arts, music, theater, and comprehensive literature studies.
+                    </p>
+                </div>
+                <div class="program-card">
+                    <img src="green.jpg" alt="Sports">
+                    <h3>Athletics & Sports</h3>
+                    <p>Competitive sports programs and physical education that promote teamwork and healthy living.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="news" class="news">
+        <div class="container">
+            <h2 class="section-title">Latest News & Events</h2>
+            <div class="news-slider">
+                <div class="news-slide active">
+                    <img src="reading.jpeg" alt="Reading competition">
+                    <h3>Annual Reading Competition Winners Announced</h3>
+                    <p>Congratulations to our students who excelled in this year's reading competition.</p>
+                </div>
+                <div class="news-slide">
+                    <img src="gradu.jpeg" alt="Graduation">
+                    <h3>Class of 2025 Graduation Ceremony</h3>
+                    <p>Join us in celebrating our graduating class as they embark on their next journey to prestigious
+                        universities worldwide.</p>
+                </div>
+            </div>
+            <div class="slider-controls">
+                <button class="slider-btn" onclick="changeSlide(-1)">Previous</button>
+                <button class="slider-btn" onclick="changeSlide(1)">Next</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="faculty" class="faculty">
+        <div class="container">
+            <h2 class="section-title">Meet Our Faculty</h2>
+            <div class="faculty-grid">
+                <div class="faculty-card">
+                    <img src="placeholder.svg" alt="Mr.Chidi Nwakuba">
+                    <h3>Mr. Chidi Nwakuba</h3>
+                    <p><strong>Principal</strong></p>
+                    <p>Teaches Chemistry, Physics, and Mathematics.</p>
+                </div>
+                <div class="faculty-card">
+                    <img src="linda.jpg" alt="Mrs.Nosa Linda">
+                    <h3>Mrs. Nosa Linda</h3>
+                    <p><strong>Founder of the school</strong></p>
+                    <p>Certificate in English.</p>
+                </div>
+                <div class="faculty-card">
+                    <img src="placeholder.svg" alt="Mrs.Udoh">
+                    <h3>Mrs. Udoh</h3>
+                    <p><strong>Vice Principal</strong></p>
+                    <p>Marketing</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Contact Us</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Get in Touch</h3>
+                    <p>📍 5, Ilogbo Elegba Road</p>
+                    <p>📞 (234)24611722</p>
+                    <p>✉️ luminaryheydayschoolslagos@gmail.com</p>
+                    <p>🕒 Monday - Friday: 8:00 AM - 3:00 PM</p>
+                    <h3 style="margin-top: 2rem;">Admissions Office</h3>
+                    <p>📞 (234)24611722</p>
+                    <p>✉️ nosalinda@gmail.com</p>
+                </div>
+                <form class="contact-form" id="contactForm" autocomplete="off">
+                    <h3>Send us a Message</h3>
+                    <div class="form-group">
+                        <label for="name">Name:</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email:</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="subject">Grade:</label>
+                        <input type="text" id="subject" name="subject" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message:</label>
+                        <textarea id="message" name="message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn">Send Message</button>
+                    <button type="button" class="btn" onclick="callNumber()">Call Now</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <button onclick="topFunction()" id="myBtn" title="Go to top">Top</button>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Luminary Heyday Schools. All rights reserved. | Excellence through honest industry.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        const mobileMenuToggle = document.getElementById('mobileMenuToggle');
+        const mobileMenuOverlay = document.getElementById('mobileMenuOverlay');
+        const verticalSidebar = document.getElementById('verticalSidebar');
+
+        function toggleMobileMenu() {
+            mobileMenuToggle.classList.toggle('active');
+            mobileMenuOverlay.classList.toggle('active');
+            verticalSidebar.classList.toggle('mobile-visible');
+        }
+
+        mobileMenuToggle.addEventListener('click', toggleMobileMenu);
+        mobileMenuOverlay.addEventListener('click', toggleMobileMenu);
+
+        // Close mobile menu when clicking on sidebar links
+        document.querySelectorAll('.sidebar-nav a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenuToggle.classList.remove('active');
+                mobileMenuOverlay.classList.remove('active');
+                verticalSidebar.classList.remove('mobile-visible');
+            });
+        });
+
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('.sidebar-nav a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // News slider functionality
+        let currentSlide = 0;
+        const slides = document.querySelectorAll('.news-slide');
+        const totalSlides = slides.length;
+
+        function showSlide(index) {
+            slides.forEach(slide => slide.classList.remove('active'));
+            slides[index].classList.add('active');
+        }
+
+        function changeSlide(direction) {
+            currentSlide += direction;
+            if (currentSlide >= totalSlides) {
+                currentSlide = 0;
+            } else if (currentSlide < 0) {
+                currentSlide = totalSlides - 1;
+            }
+            showSlide(currentSlide);
+        }
+
+        // Auto-advance slides every 5 seconds
+        setInterval(() => {
+            changeSlide(1);
+        }, 5000);
+
+        // Contact form handling
+        document.getElementById('contactForm').addEventListener('submit', function (e) {
+            e.preventDefault();
+
+            // Get form data
+            const formData = new FormData(this);
+            const name = formData.get('name');
+            const email = formData.get('email');
+            const subject = formData.get('subject');
+            const message = formData.get('message');
+
+            // Simple validation
+            if (!name || !email || !subject || !message) {
+                alert('Please fill in all fields.');
+                return;
+            }
+
+            // Email validation
+            const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+            if (!emailRegex.test(email)) {
+                alert('Please enter a valid email address.');
+                return;
+            }
+
+            // Simulate form submission
+            alert(`Thank you, ${name}! Your message has been sent. We'll get back to you soon.`);
+            this.reset();
+        });
+
+        // Add scroll effect to header
+        window.addEventListener('scroll', () => {
+            const header = document.querySelector('header');
+            if (window.scrollY > 100) {
+                header.style.background = 'rgba(44, 62, 80, 0.95)';
+            } else {
+                header.style.background = '#722F37';
+            }
+        });
+
+        // Animate elements on scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.program-card, .faculty-card, .about-content').forEach(el => {
+            el.style.opacity = '0';
+            el.style.transform = 'translateY(20px)';
+            el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+            observer.observe(el);
+        });
+
+        function callNumber() {
+            window.location.href = "tel:+23424611722";
+        }
+
+        // Back to top button
+        let mybutton = document.getElementById("myBtn");
+        window.onscroll = function () { scrollFunction() };
+
+        function scrollFunction() {
+            if (document.body.scrollTop > 20 || document.documentElement.scrollTop > 20) {
+                mybutton.style.display = "block";
+            } else {
+                mybutton.style.display = "none";
+            }
+        }
+
+        function topFunction() {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        // Sidebar mobile toggle (optional)
+        // You can add a hamburger button if you want for mobile
+        // Example:
+        // document.getElementById('sidebarToggle').onclick = function() {
+        //     document.getElementById('verticalSidebar').classList.toggle('mobile-visible');
+        // };
+    </script>
+</body>
+
+</html>

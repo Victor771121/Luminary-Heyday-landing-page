@@ -1,0 +1,1136 @@
+/* =====================================================
+   Luminary Scholar Academy — Main Stylesheet
+   Sections:
+   1. Reset & Base
+   2. Typography & Utilities
+   3. Navbar
+   4. Hero
+   5. About
+   6. Faculty
+   7. Academics
+   8. Experience / Gallery
+   9. Enrollment Form
+   10. Footer
+   11. Responsive
+===================================================== */
+
+/* ---- 1. Reset & Base ---- */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'EB Garamond', Georgia, serif;
+    color: #0d1b3e;
+    /* navy */
+    background: #fff;
+    line-height: 1.75;
+    font-size: 17px;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+ul {
+    list-style: none;
+}
+
+/* ---- 2. Typography & Utilities ---- */
+
+/* Reusable container */
+.container {
+    max-width: 1140px;
+    margin: 0 auto;
+    padding: 0 24px;
+}
+
+/* Small eyebrow label above headings */
+.section-eyebrow {
+    font-family: 'Cinzel', serif;
+    font-size: 0.7rem;
+    font-weight: 600;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: #722F37;
+    /* wine */
+    margin-bottom: 8px;
+}
+
+.section-eyebrow.center {
+    text-align: center;
+}
+
+.section-eyebrow.light {
+    color: #c9a84c;
+    /* gold on dark bg */
+}
+
+/* Main section headings */
+.section-title {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: clamp(2rem, 3.5vw, 3rem);
+    font-weight: 700;
+    color: #0d1b3e;
+    /* navy */
+    line-height: 1.15;
+    margin-bottom: 16px;
+    letter-spacing: 0.01em;
+}
+
+.section-title.center {
+    text-align: center;
+}
+
+.section-title.light {
+    color: #fff;
+}
+
+/* Button base */
+.btn {
+    display: inline-block;
+    padding: 12px 28px;
+    border-radius: 4px;
+    font-family: 'Cinzel', serif;
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: all 0.25s ease;
+    border: 2px solid transparent;
+}
+
+/* Gold filled button — wine bg, gold hover */
+.btn-gold {
+    background: #722F37;
+    /* wine */
+    color: #fff;
+    border-color: #722F37;
+}
+
+.btn-gold:hover {
+    background: #5a2029;
+    border-color: #5a2029;
+}
+
+/* Dark filled button — navy */
+.btn-dark {
+    background: #0d1b3e;
+    color: #fff;
+    border-color: #0d1b3e;
+}
+
+.btn-dark:hover {
+    background: #162550;
+    border-color: #162550;
+}
+
+/* White outline button (used on hero) */
+.btn-outline-white {
+    background: transparent;
+    color: #fff;
+    border-color: #fff;
+}
+
+.btn-outline-white:hover {
+    background: rgba(255, 255, 255, 0.15);
+}
+
+/* Primary navy button (navbar CTA) */
+.btn-primary {
+    background: #0d1b3e;
+    color: #fff;
+    border-color: #0d1b3e;
+    padding: 10px 22px;
+}
+
+.btn-primary:hover {
+    background: #722F37;
+    /* wine on hover */
+    border-color: #722F37;
+}
+
+/* Full-width button */
+.btn-full {
+    width: 100%;
+    text-align: center;
+}
+
+/* ---- 3. Navbar ---- */
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1000;
+    background: rgba(255, 255, 255, 0.97);
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+    transition: background 0.3s;
+}
+
+.nav-container {
+    max-width: 1140px;
+    margin: 0 auto;
+    padding: 0 24px;
+    height: 68px;
+    display: flex;
+    align-items: center;
+    gap: 32px;
+}
+
+/* Logo */
+.nav-logo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 0.95rem;
+    font-weight: 700;
+    color: #0d1b3e;
+    /* navy */
+    white-space: nowrap;
+}
+
+.logo-icon {
+    color: #c9a84c;
+    font-size: 1rem;
+}
+
+/* Nav links */
+.nav-links {
+    display: flex;
+    gap: 28px;
+    margin-left: auto;
+}
+
+.nav-links a {
+    font-family: 'Cinzel', serif;
+    font-size: 0.72rem;
+    font-weight: 400;
+    letter-spacing: 0.1em;
+    color: #444;
+    transition: color 0.2s;
+}
+
+.nav-links a:hover {
+    color: #722F37;
+    /* wine */
+}
+
+.nav-cta {
+    margin-left: 16px;
+}
+
+/* Hamburger (hidden on desktop) */
+.hamburger {
+    display: none;
+    flex-direction: column;
+    gap: 5px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    margin-left: auto;
+}
+
+.hamburger span {
+    display: block;
+    width: 24px;
+    height: 2px;
+    background: #0d1b3e;
+    /* navy */
+    border-radius: 2px;
+    transition: all 0.3s;
+}
+
+/* ---- 4. Hero ---- */
+.hero {
+    position: relative;
+    height: 100vh;
+    min-height: 560px;
+    /* Campus background image */
+    background: Url('school building.jpeg') center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+/* Dark gradient overlay — wine + navy tones */
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to bottom,
+            rgba(13, 27, 62, 0.6) 0%,
+            rgba(114, 47, 55, 0.4) 60%,
+            rgba(13, 27, 62, 0.75) 100%);
+}
+
+.hero-content {
+    position: relative;
+    z-index: 1;
+    color: #fff;
+    padding: 0 24px;
+}
+
+.hero-eyebrow {
+    font-family: 'Cinzel', serif;
+    font-size: 0.7rem;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: #c9a84c;
+    margin-bottom: 16px;
+}
+
+.hero-title {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: clamp(2.8rem, 7vw, 5rem);
+    font-weight: 700;
+    font-style: italic;
+    line-height: 1.1;
+    margin-bottom: 32px;
+    text-shadow: 0 2px 16px rgba(0, 0, 0, 0.35);
+    letter-spacing: 0.02em;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 16px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+/* Animated scroll chevron */
+.hero-scroll {
+    position: absolute;
+    bottom: 28px;
+    left: 50%;
+    transform: translateX(-50%);
+    color: #fff;
+    font-size: 1.1rem;
+    animation: bounce 1.8s infinite;
+    z-index: 1;
+}
+
+@keyframes bounce {
+
+    0%,
+    100% {
+        transform: translateX(-50%) translateY(0);
+    }
+
+    50% {
+        transform: translateX(-50%) translateY(8px);
+    }
+}
+
+/* ---- 5. About ---- */
+.about {
+    padding: 96px 0;
+    background: #fff;
+}
+
+/* Two-column grid: image left, text right */
+.about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 64px;
+    align-items: center;
+}
+
+.about-image-wrap {
+    position: relative;
+}
+
+.about-img {
+    width: 100%;
+    height: 420px;
+    object-fit: cover;
+    border-radius: 8px;
+    box-shadow: 0 16px 48px rgba(0, 0, 0, 0.12);
+}
+
+/* Floating badge over the image */
+.about-badge {
+    position: absolute;
+    bottom: -20px;
+    left: 24px;
+    background: #722F37;
+    /* wine */
+    color: #fff;
+    padding: 16px 24px;
+    border-radius: 6px;
+    text-align: center;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+}
+
+.badge-percent {
+    display: block;
+    font-size: 1.6rem;
+    font-weight: 700;
+    color: #c9a84c;
+}
+
+.badge-label {
+    font-size: 0.75rem;
+    letter-spacing: 0.05em;
+}
+
+.about-text {
+    color: #555;
+    margin-bottom: 32px;
+    font-size: 0.95rem;
+}
+
+/* Stats row */
+.stats-row {
+    display: flex;
+    gap: 40px;
+    margin-bottom: 32px;
+}
+
+.stat-number {
+    display: block;
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 2rem;
+    font-weight: 700;
+    color: #722F37;
+    /* wine for impact */
+}
+
+.stat-label {
+    font-size: 0.8rem;
+    color: #888;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+}
+
+/* ---- 6. Faculty ---- */
+.faculty {
+    padding: 96px 0;
+    background: #fdf6f7;
+    /* very light wine tint */
+}
+
+/* Three-column card grid */
+.faculty-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 32px;
+    margin-top: 48px;
+}
+
+.faculty-card {
+    background: #fff;
+    border-radius: 8px;
+    padding: 32px 24px;
+    text-align: center;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+    transition: transform 0.25s, box-shadow 0.25s;
+}
+
+.faculty-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 36px rgba(0, 0, 0, 0.1);
+}
+
+.faculty-photo {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin: 0 auto 16px;
+    border: 3px solid #c9a84c;
+}
+
+.faculty-name {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 1.1rem;
+    margin-bottom: 4px;
+}
+
+.faculty-role {
+    font-family: 'Cinzel', serif;
+    font-size: 0.65rem;
+    color: #c9a84c;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    margin-bottom: 12px;
+}
+
+.faculty-bio {
+    font-size: 0.875rem;
+    color: #666;
+    margin-bottom: 16px;
+}
+
+.faculty-socials {
+    display: flex;
+    gap: 12px;
+    justify-content: center;
+}
+
+.faculty-socials a {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    background: #f0f0f5;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.8rem;
+    color: #444;
+    transition: background 0.2s, color 0.2s;
+}
+
+.faculty-socials a:hover {
+    background: #722F37;
+    /* wine */
+    color: #fff;
+}
+
+/* ---- 7. Academics ---- */
+.academics {
+    padding: 96px 0;
+    background: #fff;
+}
+
+.academics-sub {
+    color: #666;
+    max-width: 560px;
+    margin-bottom: 48px;
+    font-size: 0.95rem;
+}
+
+/* Three-column icon + text layout */
+.academics-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+}
+
+.academic-item {
+    padding: 8px 0;
+}
+
+/* Colored icon circle */
+.academic-icon {
+    width: 52px;
+    height: 52px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2rem;
+    margin-bottom: 16px;
+}
+
+.academic-icon.blue {
+    background: #e8edf8;
+    color: #0d1b3e;
+    /* navy */
+}
+
+.academic-icon.gold {
+    background: #fef8e7;
+    color: #c9a84c;
+    /* gold */
+}
+
+.academic-icon.green {
+    background: #fdf0f1;
+    color: #722F37;
+    /* wine */
+}
+
+.academic-item h3 {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 1.1rem;
+    margin-bottom: 10px;
+}
+
+.academic-item p {
+    font-size: 0.875rem;
+    color: #666;
+    margin-bottom: 14px;
+}
+
+.learn-link {
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: #0d1b3e;
+    /* navy */
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    transition: color 0.2s;
+}
+
+.learn-link:hover {
+    color: #722F37;
+    /* wine */
+}
+
+/* ---- 8. Experience / Gallery ---- */
+.experience {
+    padding: 96px 0 0;
+    background: #fdf6f7;
+    /* light wine tint */
+}
+
+.experience .container {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    margin-bottom: 40px;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+/* CSS grid gallery with tall items */
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: 220px 220px;
+    gap: 4px;
+}
+
+/* First and last items span two rows */
+.gallery-item.tall {
+    grid-row: span 2;
+}
+
+.gallery-item {
+    position: relative;
+    overflow: hidden;
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+.gallery-item:hover img {
+    transform: scale(1.06);
+}
+
+/* Hover overlay — wine tint */
+.gallery-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(114, 47, 55, 0.55);
+    display: flex;
+    align-items: flex-end;
+    padding: 16px;
+    opacity: 0;
+    transition: opacity 0.3s;
+}
+
+.gallery-item:hover .gallery-overlay {
+    opacity: 1;
+}
+
+.gallery-overlay span {
+    color: #fff;
+    font-size: 0.875rem;
+    font-weight: 600;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+}
+
+/* ---- 9. Enrollment Form ---- */
+.enroll {
+    padding: 96px 0;
+    background: #0d1b3e;
+    /* deep navy */
+}
+
+.enroll-inner {
+    max-width: 680px;
+    text-align: center;
+}
+
+.enroll-sub {
+    color: rgba(255, 255, 255, 0.65);
+    margin-bottom: 40px;
+    font-size: 0.95rem;
+}
+
+.enroll-form {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    text-align: left;
+}
+
+/* Two-column input rows */
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+}
+
+/* Single-column row (select) */
+.form-row:has(select) {
+    grid-template-columns: 1fr;
+}
+
+.enroll-form input,
+.enroll-form select {
+    width: 100%;
+    padding: 14px 16px;
+    background: rgba(255, 255, 255, 0.07);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 4px;
+    color: #fff;
+    font-size: 0.875rem;
+    font-family: 'EB Garamond', Georgia, serif;
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+.enroll-form input::placeholder {
+    color: rgba(255, 255, 255, 0.45);
+}
+
+.enroll-form input:focus,
+.enroll-form select:focus {
+    border-color: #c9a84c;
+}
+
+/* Style the select dropdown */
+.enroll-form select {
+    appearance: none;
+    cursor: pointer;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%23c9a84c' stroke-width='1.5' fill='none'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 16px center;
+}
+
+.enroll-form select option {
+    background: #0d1b3e;
+    /* navy */
+    color: #fff;
+}
+
+/* ---- 10. Footer ---- */
+.footer {
+    background: #060e20;
+    /* darker navy */
+    color: rgba(255, 255, 255, 0.75);
+    padding: 64px 0 0;
+}
+
+/* Four-column footer grid */
+.footer-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1.5fr;
+    gap: 48px;
+    padding-bottom: 48px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.footer-logo {
+    color: #fff;
+    margin-bottom: 16px;
+}
+
+.footer-tagline {
+    font-size: 0.875rem;
+    line-height: 1.7;
+    margin-bottom: 24px;
+    color: rgba(255, 255, 255, 0.55);
+}
+
+/* Social icon row */
+.footer-socials {
+    display: flex;
+    gap: 12px;
+}
+
+.footer-socials a {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.08);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.85rem;
+    color: rgba(255, 255, 255, 0.7);
+    transition: background 0.2s, color 0.2s;
+}
+
+.footer-socials a:hover {
+    background: #c9a84c;
+    color: #fff;
+}
+
+.footer-col h4 {
+    font-family: 'Cinzel', serif;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #fff;
+    text-transform: uppercase;
+    letter-spacing: 0.18em;
+    margin-bottom: 20px;
+}
+
+.footer-col ul li {
+    margin-bottom: 10px;
+    font-size: 0.875rem;
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+}
+
+.footer-col ul li i {
+    color: #c9a84c;
+    margin-top: 3px;
+    flex-shrink: 0;
+}
+
+.footer-col ul li a {
+    color: rgba(255, 255, 255, 0.65);
+    transition: color 0.2s;
+}
+
+.footer-col ul li a:hover {
+    color: #c9a84c;
+}
+
+/* Bottom bar */
+.footer-bottom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 24px;
+    max-width: 1140px;
+    margin: 0 auto;
+    font-size: 0.8rem;
+    color: rgba(255, 255, 255, 0.4);
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.footer-bottom-links {
+    display: flex;
+    gap: 20px;
+}
+
+.footer-bottom-links a {
+    color: rgba(255, 255, 255, 0.4);
+    transition: color 0.2s;
+}
+
+.footer-bottom-links a:hover {
+    color: #c9a84c;
+}
+
+/* ---- 11. Responsive ---- */
+
+/* --- Tablet: 768px–1024px --- */
+@media (max-width: 1024px) {
+    .faculty-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 20px;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 36px;
+    }
+}
+
+/* --- Tablet: up to 900px --- */
+@media (max-width: 900px) {
+
+    /* Reduce section padding */
+    .about,
+    .faculty,
+    .academics,
+    .experience,
+    .enroll {
+        padding: 64px 0;
+    }
+
+    .experience {
+        padding-bottom: 0;
+    }
+
+    /* Stack about grid */
+    .about-grid {
+        grid-template-columns: 1fr;
+        gap: 64px;
+        /* extra room for the badge that hangs below image */
+    }
+
+    /* Shrink image height */
+    .about-img {
+        height: 320px;
+    }
+
+    /* Faculty 2 columns */
+    .faculty-grid {
+        grid-template-columns: repeat(2, 1fr);
+        max-width: 100%;
+    }
+
+    /* Stack academics */
+    .academics-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 32px;
+    }
+
+    /* Gallery 2 columns with fixed row height */
+    .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows: repeat(2, 240px);
+    }
+
+    .gallery-item.tall {
+        grid-row: span 1;
+    }
+}
+
+/* --- Mobile: up to 640px --- */
+@media (max-width: 640px) {
+
+    /* ---- Navbar ---- */
+    .hamburger {
+        display: flex;
+    }
+
+    .nav-links,
+    .nav-cta {
+        display: none;
+    }
+
+    /* Dropdown menu panel */
+    .nav-links.open {
+        display: flex;
+        flex-direction: column;
+        position: absolute;
+        top: 68px;
+        left: 0;
+        right: 0;
+        background: #fff;
+        padding: 16px 24px 24px;
+        box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+        gap: 0;
+        border-top: 2px solid #722F37;
+    }
+
+    .nav-links.open li {
+        border-bottom: 1px solid #f0f0f0;
+    }
+
+    .nav-links.open a {
+        display: block;
+        padding: 12px 0;
+        font-size: 1rem;
+        color: #0d1b3e;
+    }
+
+    /* ---- Hero ---- */
+    .hero {
+        min-height: 100svh;
+        /* use svh to avoid mobile browser chrome issues */
+    }
+
+    .hero-title {
+        font-size: clamp(2rem, 8vw, 2.8rem);
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .hero-buttons .btn {
+        width: 100%;
+        max-width: 280px;
+        text-align: center;
+    }
+
+    /* ---- About ---- */
+    .about {
+        padding: 56px 0 72px;
+        /* extra bottom for badge overflow */
+    }
+
+    .about-grid {
+        gap: 56px;
+    }
+
+    .about-img {
+        height: 260px;
+    }
+
+    /* Badge sits below image — give it room */
+    .about-badge {
+        bottom: -24px;
+        left: 16px;
+        padding: 12px 18px;
+    }
+
+    .stats-row {
+        gap: 24px;
+        flex-wrap: wrap;
+    }
+
+    /* ---- Faculty ---- */
+    .faculty-grid {
+        grid-template-columns: 1fr;
+        max-width: 360px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    /* ---- Academics ---- */
+    .academics-grid {
+        grid-template-columns: 1fr;
+        gap: 28px;
+    }
+
+    /* ---- Gallery ---- */
+    .gallery-grid {
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: repeat(2, 180px);
+        gap: 3px;
+    }
+
+    .gallery-item.tall {
+        grid-row: span 1;
+    }
+
+    /* ---- Enroll form ---- */
+    .enroll {
+        padding: 56px 0;
+    }
+
+    .form-row {
+        grid-template-columns: 1fr;
+    }
+
+    /* ---- Footer ---- */
+    .footer {
+        padding-top: 48px;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr;
+        gap: 32px;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        text-align: center;
+        gap: 8px;
+    }
+}
+
+/* ---- Hamburger → X animation when menu is open ---- */
+.hamburger[aria-expanded="true"] span:nth-child(1) {
+    transform: translateY(7px) rotate(45deg);
+}
+
+.hamburger[aria-expanded="true"] span:nth-child(2) {
+    opacity: 0;
+    transform: scaleX(0);
+}
+
+.hamburger[aria-expanded="true"] span:nth-child(3) {
+    transform: translateY(-7px) rotate(-45deg);
+}
+
+/* ---- WhatsApp link (enroll form) ---- */
+.whatsapp-link {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 4px;
+    padding: 13px 28px;
+    border-radius: 4px;
+    background: #25D366;
+    color: #fff;
+    font-family: 'Cinzel', serif;
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    text-decoration: none;
+    transition: background 0.25s ease;
+}
+
+.whatsapp-link i {
+    font-size: 1.1rem;
+    letter-spacing: 0;
+}
+
+.whatsapp-link:hover {
+    background: #1ebe5d;
+}
+
+/* ---- Select optgroup styling ---- */
+.enroll-form select optgroup {
+    background: #0d1b3e;
+    color: #c9a84c;
+    font-family: 'Cinzel', serif;
+    font-size: 0.65rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+}
+
+.enroll-form select optgroup option {
+    color: #fff;
+    font-family: 'EB Garamond', Georgia, serif;
+    font-size: 0.95rem;
+    text-transform: none;
+    letter-spacing: 0;
+}
+
+/* ---- Sub-page navbar fix (gallery, syllabus) ---- */
+@media (max-width: 640px) {
+
+    /* Prevent logo text overflowing on sub-pages with a back button */
+    .nav-container {
+        gap: 12px;
+    }
+
+    .nav-logo .logo-text {
+        font-size: 0.75rem;
+        white-space: normal;
+        line-height: 1.3;
+        max-width: 180px;
+    }
+
+    /* Gallery back button — icon only */
+    .gal-back-btn .fa-arrow-left~* {
+        display: none;
+    }
+}
+
+/* ---- Active page link highlight (sub-pages) ---- */
+.nav-links a.active-page {
+    color: #722F37;
+    font-weight: 600;
+}
