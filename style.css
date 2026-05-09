@@ -599,8 +599,10 @@ ul {
     justify-content: space-between;
     margin-bottom: 40px;
     flex-wrap: wrap;
-    gap: 16px;
+    gap: 26px;
 }
+
+
 
 /* CSS grid gallery with tall items */
 .gallery-grid {
